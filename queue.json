@@ -582,7 +582,7 @@
   {
     "id": "rita-ig01-weekly-report",
     "date": "2026-11-23",
-    "status": "ready",
+    "status": "published",
     "format": "carousel",
     "title": "Опять собирать отчёт вручную?",
     "image_urls": [
@@ -636,7 +636,10 @@
       "caption_characters": 1215,
       "synthetic_media_disclosed": true,
       "synthetic_example_data": true
-    }
+    },
+    "media_id": "18039812129904439",
+    "permalink": "https://www.instagram.com/p/DgVRDbmoYgd/",
+    "published_date": "2026-11-29"
   },
   {
     "id": "auto-2026-11-22-xlookup-left",
