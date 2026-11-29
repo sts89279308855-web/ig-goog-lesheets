@@ -1,9 +1,10 @@
 {
-  "status": "running",
+  "status": "generated",
   "generated": [
     "auto-2026-12-07-weekday-number"
   ],
   "stock_days": 8,
-  "updated_at": "2026-11-29T15:38:20.211469+05:00",
+  "remaining_topics": 14,
+  "updated_at": "2026-11-29T15:38:22.704586+05:00",
   "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/46253178549"
 }
