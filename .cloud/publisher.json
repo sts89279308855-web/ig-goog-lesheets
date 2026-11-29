@@ -1,6 +1,80 @@
 {
-  "status": "failed",
-  "message": "invalid literal for int() with base 10: 'FINISHED'",
-  "updated_at": "2026-11-29T03:47:39.476345+05:00",
-  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/46198404743"
+  "status": "ready",
+  "authentication": "verified",
+  "time_zone": "Asia/Yekaterinburg",
+  "daily_time": "20:40",
+  "ready_queue": [
+    {
+      "id": "rita-ig01-weekly-report",
+      "date": "2026-11-23",
+      "title": "Опять собирать отчёт вручную?"
+    },
+    {
+      "id": "auto-2026-11-24-reorder-threshold",
+      "date": "2026-11-24",
+      "title": "Таблица подскажет, что пора заказать"
+    },
+    {
+      "id": "auto-2026-11-25-array-line-total",
+      "date": "2026-11-25",
+      "title": "Стоимость всех строк одной формулой"
+    },
+    {
+      "id": "auto-2026-11-26-growth-base",
+      "date": "2026-11-26",
+      "title": "Рост выручки: считаем от правильной базы"
+    },
+    {
+      "id": "auto-2026-11-27-textjoin-name",
+      "date": "2026-11-27",
+      "title": "Собираем ФИО без лишнего пробела"
+    },
+    {
+      "id": "auto-2026-11-28-month-key",
+      "date": "2026-11-28",
+      "title": "Дата в отчёте: выделяем месяц"
+    },
+    {
+      "id": "auto-2026-11-29-dropdown-catalog",
+      "date": "2026-11-29",
+      "title": "Как молоко раздвоилось в отчёте"
+    },
+    {
+      "id": "auto-2026-11-30-clean-controls",
+      "date": "2026-11-30",
+      "title": "Убираем скрытые переносы строк"
+    },
+    {
+      "id": "auto-2026-12-01-len-check",
+      "date": "2026-12-01",
+      "title": "Проверяем длину артикула"
+    },
+    {
+      "id": "auto-2026-12-02-workdays-holiday",
+      "date": "2026-12-02",
+      "title": "Почему в неделе четыре рабочих дня?"
+    },
+    {
+      "id": "auto-2026-12-03-left-prefix",
+      "date": "2026-12-03",
+      "title": "Выделяем префикс артикула"
+    },
+    {
+      "id": "auto-2026-12-04-right-code",
+      "date": "2026-12-04",
+      "title": "Получаем последние цифры кода"
+    },
+    {
+      "id": "auto-2026-12-05-month-end",
+      "date": "2026-12-05",
+      "title": "Когда закрывается февраль?"
+    },
+    {
+      "id": "auto-2026-12-06-date-age-complete",
+      "date": "2026-12-06",
+      "title": "Сколько полных месяцев прошло?"
+    }
+  ],
+  "updated_at": "2026-11-29T12:12:09.807936+05:00",
+  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/46236885666"
 }
