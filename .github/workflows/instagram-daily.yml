@@ -37,10 +37,10 @@ jobs:
           COMMIT: ${{ github.sha }}
         run: |
           mkdir -p scripts
-          curl -fsSL "https://raw.githubusercontent.com/$REPO/$COMMIT/scripts/cloud_publish_test.py" -o scripts/cloud_publish_test.py
-          curl -fsSL "https://raw.githubusercontent.com/$REPO/$COMMIT/scripts/cloud_pipeline.py" -o scripts/cloud_pipeline.py
-          curl -fsSL "https://raw.githubusercontent.com/$REPO/$COMMIT/scripts/test_cloud_pipeline.py" -o scripts/test_cloud_pipeline.py
-      - name: Verify duplicate-publication protections
-        run: python3 scripts/test_cloud_pipeline.py
+          for file in cloud_publish_test.py cloud_pipeline.py test_cloud_pipeline.py test_carousel_pipeline.py test_mcp_response.py; do
+            curl -fsSL "https://raw.githubusercontent.com/$REPO/$COMMIT/scripts/$file" -o "scripts/$file"
+          done
+      - name: Verify publishing, carousel and provider response handling
+        run: python3 -m unittest discover -s scripts -p 'test_*.py'
       - name: Publish once or audit
         run: python3 -u scripts/cloud_pipeline.py "$MODE"

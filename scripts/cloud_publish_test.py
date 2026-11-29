@@ -40,8 +40,20 @@ class MCP:
   entry=result.get('data',{}).get('results',[{}])[0].get('response',{})
   if 'data' not in entry:raise RuntimeError('Incomplete provider response; refusing to continue: '+name)
   data=entry.get('data',{})
-  if not entry.get('successful') or data.get('http_error') or int(data.get('status_code',200))>=400:
+  if not entry.get('successful') or data.get('http_error'):
    raise RuntimeError('Provider tool failed: '+name)
+  code = data.get('status_code', 200)
+  # Instagram's status endpoint uses this field for the container's processing state.
+  if name == 'INSTAGRAM_GET_POST_STATUS' and code in (
+      'IN_PROGRESS', 'FINISHED', 'ERROR', 'EXPIRED', 'PUBLISHED'
+  ):
+   return data
+  try:
+   http_status = int(code)
+  except (TypeError, ValueError):
+   raise RuntimeError('Invalid provider status_code: ' + name) from None
+  if http_status >= 400:
+   raise RuntimeError('Provider tool failed: ' + name)
   return data
 
 def gh(path,method='GET',body=None):
