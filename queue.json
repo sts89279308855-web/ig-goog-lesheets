@@ -990,5 +990,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "e88be48ea16d5ac043c67b9c163aeae666bd9fd3b037d937c06f805426d6f436"
+  },
+  {
+    "id": "auto-2026-12-07-weekday-number",
+    "date": "2026-12-07",
+    "status": "ready",
+    "format": "short",
+    "title": "Какой день недели у поставки?",
+    "source_topic": "weekday-number",
+    "topic_hash": "90b4b0bfdae647186c8041e125a03f15fcc91319fde83f0695e391972d38acf0",
+    "video": "reels/auto-2026-12-07-weekday-number.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2026-12-07-weekday-number.mp4",
+    "caption": "Какой день недели у поставки?\n\nУчебный пример. Google Таблицы, русская локаль, английские имена функций.\n\nA2: 02.11.2026. Введите дату поставки.\nВторой аргумент 2 задаёт понедельник как первый день недели.\nДля 02.11.2026 результат 1. Для воскресенья 08.11.2026 результат 7. Если дата вставилась текстом, сначала преобразуйте её в дату.\n\n=WEEKDAY(A2;2)\n\nПерешлите тому, кто вручную делит поставки по дням недели.\n\nОзвучка — синтетическая.",
+    "hashtags": "#googleтаблицы #формулы #автоматизация",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 35.46,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "768f943866ae437c4352e588c9d818e2274b798da047f30033025dcbfb959391"
   }
 ]
