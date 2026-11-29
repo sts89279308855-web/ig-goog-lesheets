@@ -164,3 +164,6 @@
 
 - 2026-11-29 — облачная публикация rita-ig01-weekly-report: https://www.instagram.com/p/DgVRDbmoYgd/
   media_id=18039812129904439
+
+- 2026-11-30 — облачная публикация auto-2026-11-24-reorder-threshold: https://www.instagram.com/reel/DgVkxGbhly3/
+  media_id=17968651800232532
