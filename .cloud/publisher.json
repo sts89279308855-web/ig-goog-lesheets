@@ -1,7 +1,6 @@
 {
-  "status": "published",
-  "reel_id": "rita-ig01-weekly-report",
-  "permalink": "https://www.instagram.com/p/DgVRDbmoYgd/",
-  "updated_at": "2026-11-29T21:32:36.612333+05:00",
-  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/46284559023"
+  "status": "skipped_already_posted_today",
+  "date": "2026-11-29",
+  "updated_at": "2026-11-29T22:49:55.307333+05:00",
+  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/46291762250"
 }
