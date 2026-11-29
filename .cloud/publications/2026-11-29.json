@@ -1,22 +1,5 @@
 {
-  "status": "preparing",
+  "status": "created",
   "reel_id": "rita-ig01-weekly-report",
-  "image_urls": [
-    "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/5b3e1b63f9da84e48b6b59901b7962048821b812/posts/rita-ig01/01.jpg",
-    "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/5b3e1b63f9da84e48b6b59901b7962048821b812/posts/rita-ig01/02.jpg",
-    "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/5b3e1b63f9da84e48b6b59901b7962048821b812/posts/rita-ig01/03.jpg",
-    "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/5b3e1b63f9da84e48b6b59901b7962048821b812/posts/rita-ig01/04.jpg",
-    "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/5b3e1b63f9da84e48b6b59901b7962048821b812/posts/rita-ig01/05.jpg",
-    "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/5b3e1b63f9da84e48b6b59901b7962048821b812/posts/rita-ig01/06.jpg",
-    "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/5b3e1b63f9da84e48b6b59901b7962048821b812/posts/rita-ig01/07.jpg"
-  ],
-  "child_ids": [
-    "18032002844744981",
-    "18032002862744981",
-    "18032002880744981",
-    "18032002898744981",
-    "18032002916744981",
-    "18032002934744981",
-    "18032002952744981"
-  ]
+  "container_id": "18032169191744981"
 }
