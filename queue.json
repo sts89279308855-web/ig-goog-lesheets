@@ -700,7 +700,7 @@
   {
     "id": "auto-2026-11-25-array-line-total",
     "date": "2026-11-25",
-    "status": "ready",
+    "status": "published",
     "format": "lesson",
     "title": "Стоимость всех строк одной формулой",
     "source_topic": "array-line-total",
@@ -720,7 +720,10 @@
       "speech_tempo": 1.0,
       "synthetic_media_disclosed": true
     },
-    "sha256": "aafc359cdb26b590186e9aa5c1920d2beb984b8c3abfa50812ac1988a621d5ac"
+    "sha256": "aafc359cdb26b590186e9aa5c1920d2beb984b8c3abfa50812ac1988a621d5ac",
+    "media_id": "17898573687616280",
+    "permalink": "https://www.instagram.com/reel/DgYRRUshJCv/",
+    "published_date": "2026-12-01"
   },
   {
     "id": "auto-2026-11-26-growth-base",
