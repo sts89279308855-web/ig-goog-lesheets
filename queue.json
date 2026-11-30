@@ -1021,5 +1021,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "768f943866ae437c4352e588c9d818e2274b798da047f30033025dcbfb959391"
+  },
+  {
+    "id": "auto-2026-12-08-replace-nbsp",
+    "date": "2026-12-08",
+    "status": "ready",
+    "format": "short",
+    "title": "Пробел, который пришёл из сайта",
+    "source_topic": "replace-nbsp",
+    "topic_hash": "63272d87b2ec053777fca81c73f811da96338090783781464007e1ca3210153d",
+    "video": "reels/auto-2026-12-08-replace-nbsp.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2026-12-08-replace-nbsp.mp4",
+    "caption": "Пробел, который пришёл из сайта\n\nУчебный пример. Google Таблицы, русская локаль, английские имена функций.\n\nВ A2 введите код AB, затем неразрывный пробел и 12. Тестовое значение можно создать формулой =\"AB\"&CHAR(160)&\"12\".\nSUBSTITUTE меняет символ с кодом 160 на обычный пробел.\nВ результате AB 12 с обычным пробелом. Если пробел в A2 уже обычный, значение сохранится. Другие виды пробелов требуют отдельной проверки.\n\n=SUBSTITUTE(A2;CHAR(160);\" \")\n\nПерешлите коллеге, который копирует коды из браузера.\n\nОзвучка — синтетическая.",
+    "hashtags": "#googleтаблицы #формулы #автоматизация",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 39.0,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "35effa9979142a3bb1f1a138b3ee15792c4819cd735acd0d5c112613f5f60597"
   }
 ]
