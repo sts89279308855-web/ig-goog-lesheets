@@ -1,10 +1,8 @@
 {
-  "status": "generated",
-  "generated": [
-    "auto-2026-12-08-replace-nbsp"
-  ],
+  "status": "up_to_date",
+  "generated": [],
   "stock_days": 8,
-  "remaining_topics": 19,
-  "updated_at": "2026-11-30T13:01:24.752115+05:00",
-  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/46378004209"
+  "remaining_topics": 20,
+  "updated_at": "2026-11-30T13:03:23.988543+05:00",
+  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/46378356708"
 }
