@@ -1,9 +1,10 @@
 {
   "status": "running",
   "generated": [
-    "auto-2026-12-09-subtotal-visible-sales"
+    "auto-2026-12-09-subtotal-visible-sales",
+    "auto-2026-12-10-exact-case"
   ],
   "stock_days": 8,
-  "updated_at": "2026-12-02T00:35:06.528850+05:00",
+  "updated_at": "2026-12-02T00:36:17.199682+05:00",
   "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/46727207418"
 }
