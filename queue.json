@@ -1074,5 +1074,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "b80a327325f4d4a20c4848620f7b9e0a4003a10e0ee92d479f30482007a936db"
+  },
+  {
+    "id": "auto-2026-12-10-exact-case",
+    "date": "2026-12-10",
+    "status": "ready",
+    "format": "short",
+    "title": "С виду одинаковые коды",
+    "source_topic": "exact-case",
+    "topic_hash": "f18b1f0a093f562a6f590fe933d097f8d79ec90e120cd81a3f82fb676644a3f2",
+    "video": "reels/auto-2026-12-10-exact-case.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2026-12-10-exact-case.mp4",
+    "caption": "С виду одинаковые коды\n\nУчебный пример. Google Таблицы, русская локаль, английские имена функций.\n\nВведите в A2 Ab-17, в B2 AB-17.\nEXACT сравнивает строки с учётом регистра. Поставьте формулу в C2.\nОтвет FALSE. Введите в B2 Ab-17, получите TRUE. Если в конце B2 остался пробел, ответ снова FALSE.\n\n=EXACT(A2;B2)\n\nПерешлите тому, кто сверяет коды из двух выгрузок.\n\nОзвучка — синтетическая.",
+    "hashtags": "#googleтаблицы #формулы #автоматизация",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 32.08,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "5332290af482d2f7ecb031fe20875197e429d1a6be8134bc43bde408f70d196a"
   }
 ]
