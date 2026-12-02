@@ -1,11 +1,8 @@
 {
-  "status": "generated",
-  "generated": [
-    "auto-2026-12-09-subtotal-visible-sales",
-    "auto-2026-12-10-exact-case"
-  ],
+  "status": "up_to_date",
+  "generated": [],
   "stock_days": 8,
-  "remaining_topics": 18,
-  "updated_at": "2026-12-02T00:36:18.853907+05:00",
-  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/46727207418"
+  "remaining_topics": 20,
+  "updated_at": "2026-12-02T20:46:19.699348+05:00",
+  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/46918538801"
 }
