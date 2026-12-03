@@ -1,7 +1,6 @@
 {
-  "status": "published",
-  "reel_id": "auto-2026-11-26-growth-base",
-  "permalink": "https://www.instagram.com/reel/DgffiprvXay/",
-  "updated_at": "2026-12-03T20:51:51.643132+05:00",
-  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/47143539236"
+  "status": "skipped_already_posted_today",
+  "date": "2026-12-03",
+  "updated_at": "2026-12-03T22:28:45.286464+05:00",
+  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/47162804517"
 }
