@@ -1099,5 +1099,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "5332290af482d2f7ecb031fe20875197e429d1a6be8134bc43bde408f70d196a"
+  },
+  {
+    "id": "auto-2026-12-11-mod-boxes",
+    "date": "2026-12-11",
+    "status": "ready",
+    "format": "short",
+    "title": "Пять штук не влезли в коробки",
+    "source_topic": "mod-boxes",
+    "topic_hash": "3db46f706e4221326a21927151fdc36bf5ed8143c6b4f47500a9d8b691511e3b",
+    "video": "reels/auto-2026-12-11-mod-boxes.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2026-12-11-mod-boxes.mp4",
+    "caption": "Пять штук не влезли в коробки\n\nУчебный пример. Google Таблицы, русская локаль, английские имена функций.\n\nA2 = 53, B2 = 12. В C2 нужна формула остатка.\n\nЧетыре полные коробки вмещают 48 штук. Остаток — 5.\n\n=MOD(A2;B2)\n\nПоменяйте A2 на 48. Остаток станет нулём. Размер коробки должен быть больше нуля.\n\nПерешлите коллеге, который комплектует коробки.\n\nОзвучка — синтетическая.",
+    "hashtags": "#googleтаблицы #формулы #автоматизация",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 31.29,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "8445379ead6fadc5e58c4ed8b9cdde65f457513d82d2fd7a764cbffe700d6c17"
   }
 ]
