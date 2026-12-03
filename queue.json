@@ -728,7 +728,7 @@
   {
     "id": "auto-2026-11-26-growth-base",
     "date": "2026-11-26",
-    "status": "ready",
+    "status": "published",
     "format": "short",
     "title": "Рост выручки: считаем от правильной базы",
     "source_topic": "growth-base",
@@ -748,7 +748,10 @@
       "speech_tempo": 1.0,
       "synthetic_media_disclosed": true
     },
-    "sha256": "f603da0f0f1d473988620fee85a5fcbb29584897c653b474c8cfc0c1f09cb424"
+    "sha256": "f603da0f0f1d473988620fee85a5fcbb29584897c653b474c8cfc0c1f09cb424",
+    "media_id": "18223457236349064",
+    "permalink": "https://www.instagram.com/reel/DgffiprvXay/",
+    "published_date": "2026-12-03"
   },
   {
     "id": "auto-2026-11-27-textjoin-name",
