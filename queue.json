@@ -1127,5 +1127,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "8445379ead6fadc5e58c4ed8b9cdde65f457513d82d2fd7a764cbffe700d6c17"
+  },
+  {
+    "id": "auto-2026-12-12-split-shipment-code",
+    "date": "2026-12-12",
+    "status": "ready",
+    "format": "short",
+    "title": "Поставщик склеил склад и ячейку",
+    "source_topic": "split-shipment-code",
+    "topic_hash": "785fc9b6bb4e3000d67c720595132f2cb304ea8efede9c93a90c59fb3b0352f2",
+    "video": "reels/auto-2026-12-12-split-shipment-code.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2026-12-12-split-shipment-code.mp4",
+    "caption": "Поставщик склеил склад и ячейку\n\nУчебный пример. Google Таблицы, русская локаль, английские имена функций.\n\nВведите Север/Б12 в A2. Оставьте B2 и C2 пустыми.\n\nВставьте формулу в B2. В B2 появится Север, а в C2 — Б12.\n\n=SPLIT(A2;\"/\")\n\nВведите в A2 только Север. Формула вернёт Север в B2, C2 будет пустой.\n\nПерешлите тому, кто разбирает коды поставщиков вручную.\n\nОзвучка — синтетическая.",
+    "hashtags": "#googleтаблицы #формулы #автоматизация",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 29.58,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "c3d03bcf8098278f1f0188d88a4484877474273e0a4c4c915c4ec4a618f45b56"
   }
 ]
