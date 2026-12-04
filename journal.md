@@ -191,3 +191,6 @@
 
 - 2026-12-04 — облачная публикация auto-2026-11-27-textjoin-name: https://www.instagram.com/reel/DgiIZWXhEDf/
   media_id=18181226716451704
+
+- 2026-12-05 — облачная публикация auto-2026-11-28-month-key: https://www.instagram.com/reel/DgifbFpIzJh/
+  media_id=18139572277733923
