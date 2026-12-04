@@ -188,3 +188,6 @@
 
 - 2026-12-03 — облачная публикация auto-2026-11-26-growth-base: https://www.instagram.com/reel/DgffiprvXay/
   media_id=18223457236349064
+
+- 2026-12-04 — облачная публикация auto-2026-11-27-textjoin-name: https://www.instagram.com/reel/DgiIZWXhEDf/
+  media_id=18181226716451704
