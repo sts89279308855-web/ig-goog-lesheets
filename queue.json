@@ -756,7 +756,7 @@
   {
     "id": "auto-2026-11-27-textjoin-name",
     "date": "2026-11-27",
-    "status": "ready",
+    "status": "published",
     "format": "short",
     "title": "Собираем ФИО без лишнего пробела",
     "source_topic": "textjoin-name",
@@ -776,7 +776,10 @@
       "speech_tempo": 1.0,
       "synthetic_media_disclosed": true
     },
-    "sha256": "7436c25dfc3aab8f86b81e1a2aada6546a2b2edf48e92172ba062276d0c5dfa0"
+    "sha256": "7436c25dfc3aab8f86b81e1a2aada6546a2b2edf48e92172ba062276d0c5dfa0",
+    "media_id": "18181226716451704",
+    "permalink": "https://www.instagram.com/reel/DgiIZWXhEDf/",
+    "published_date": "2026-12-04"
   },
   {
     "id": "auto-2026-11-28-month-key",
