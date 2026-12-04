@@ -784,7 +784,7 @@
   {
     "id": "auto-2026-11-28-month-key",
     "date": "2026-11-28",
-    "status": "ready",
+    "status": "published",
     "format": "short",
     "title": "Дата в отчёте: выделяем месяц",
     "source_topic": "month-key",
@@ -804,7 +804,10 @@
       "speech_tempo": 1.0,
       "synthetic_media_disclosed": true
     },
-    "sha256": "477220669149dc6fa65b11b4967bc9e640a28bffd3ea01d4d2293e146ac06e3b"
+    "sha256": "477220669149dc6fa65b11b4967bc9e640a28bffd3ea01d4d2293e146ac06e3b",
+    "media_id": "18139572277733923",
+    "permalink": "https://www.instagram.com/reel/DgifbFpIzJh/",
+    "published_date": "2026-12-05"
   },
   {
     "id": "auto-2026-11-29-dropdown-catalog",
