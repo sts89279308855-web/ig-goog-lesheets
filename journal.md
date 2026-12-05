@@ -194,3 +194,6 @@
 
 - 2026-12-05 — облачная публикация auto-2026-11-28-month-key: https://www.instagram.com/reel/DgifbFpIzJh/
   media_id=18139572277733923
+
+- 2026-12-06 — облачная публикация auto-2026-11-29-dropdown-catalog: https://www.instagram.com/reel/DglBVa-qmd0/
+  media_id=18057840467807290
