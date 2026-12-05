@@ -812,7 +812,7 @@
   {
     "id": "auto-2026-11-29-dropdown-catalog",
     "date": "2026-11-29",
-    "status": "ready",
+    "status": "published",
     "format": "lesson",
     "title": "Как молоко раздвоилось в отчёте",
     "source_topic": "dropdown-catalog",
@@ -832,7 +832,10 @@
       "speech_tempo": 1.0,
       "synthetic_media_disclosed": true
     },
-    "sha256": "df46e0cfaa4c9cd1f9734a4bce92c2e3bcc137ffb40deda043df6b76fc35c7af"
+    "sha256": "df46e0cfaa4c9cd1f9734a4bce92c2e3bcc137ffb40deda043df6b76fc35c7af",
+    "media_id": "18057840467807290",
+    "permalink": "https://www.instagram.com/reel/DglBVa-qmd0/",
+    "published_date": "2026-12-06"
   },
   {
     "id": "auto-2026-11-30-clean-controls",
