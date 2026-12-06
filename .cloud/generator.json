@@ -1,10 +1,11 @@
 {
-  "status": "running",
+  "status": "generated",
   "generated": [
     "auto-2026-12-13-transpose-linked-layout",
     "auto-2026-12-14-abs-stock-gap"
   ],
   "stock_days": 8,
-  "updated_at": "2026-12-06T15:14:12.402787+05:00",
+  "remaining_topics": 19,
+  "updated_at": "2026-12-06T15:14:14.044516+05:00",
   "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/47636927646"
 }
