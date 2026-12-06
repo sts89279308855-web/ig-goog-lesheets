@@ -1186,5 +1186,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "38e69fc46d034f1a2cc21897b63d460e2a2d75f0de2024f1f158027b937a96e2"
+  },
+  {
+    "id": "auto-2026-12-14-abs-stock-gap",
+    "date": "2026-12-14",
+    "status": "ready",
+    "format": "short",
+    "title": "Недостача и излишек: сколько штук не сходится?",
+    "source_topic": "abs-stock-gap",
+    "topic_hash": "5af94f9cb8fd1e4862ff078b7a27cb27cf2f4516fa627b7e5a9e2e08621129f0",
+    "video": "reels/auto-2026-12-14-abs-stock-gap.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2026-12-14-abs-stock-gap.mp4",
+    "caption": "Недостача и излишек: сколько штук не сходится?\n\nGoogle Таблицы, русская локаль; английские имена функций. Учебные данные.\n\nB2 — по учёту 120 штук. C2 — пересчитали 113. В D2 введите:\n=ABS(B2-C2)\n\nРезультат 7: абсолютная величина расхождения. При C2=127 результат тоже 7, при C2=120 — 0.\n\nABS убирает знак. Поэтому рядом сохраните направление разницы: в E2 =C2-B2. Получим соответственно -7, +7 или 0. Минус — фактически меньше учёта, плюс — больше. Вводите числа и сравнивайте одинаковые единицы; незаполненную ячейку не считайте подтверждённым нулевым остатком.\n\nСохраните и перешлите тому, кто сверяет склад после пересчёта. Все консультации бесплатные.\n\nОзвучка — синтетическая.",
+    "hashtags": "#GoogleТаблицы #Учет #Склад #Автоматизация",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 38.08,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "3841beed3ddc2cdab45dd3dbd076aa39f302f9cddabf9c87aed6f98be5dbdb5e"
   }
 ]
