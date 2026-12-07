@@ -1214,5 +1214,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "3841beed3ddc2cdab45dd3dbd076aa39f302f9cddabf9c87aed6f98be5dbdb5e"
+  },
+  {
+    "id": "auto-2026-12-15-ceiling-order-multiple",
+    "date": "2026-12-15",
+    "status": "ready",
+    "format": "short",
+    "title": "Нужно 23 штуки. Продают по шесть",
+    "source_topic": "ceiling-order-multiple",
+    "topic_hash": "6b76a39107b546650af05f4841c51ef280c2f4053ff3e9c28a8f8dc14dbded1e",
+    "video": "reels/auto-2026-12-15-ceiling-order-multiple.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2026-12-15-ceiling-order-multiple.mp4",
+    "caption": "Учебный пример. Google Таблицы, русская локаль, английские функции, разделитель ;.\n\nB2 = 23 — нужно штук. C2 = 6 — штук в упаковке. В D2:\n=CEILING(B2;C2)\nПолучаем 24 штуки: четыре упаковки по шесть. Округляем вверх до кратного размеру упаковки.\nПри B2 = 24 ответ 24, при B2 = 0 ответ 0. B2 — неотрицательное целое, C2 — положительное целое. Нулевая упаковка недопустима. Минимальную партию и наличие проверяйте отдельно.\nПерешлите коллеге из закупок: штуки и упаковки — разные величины.\n\nОзвучка — синтетическая.",
+    "hashtags": "#googleтаблицы #формулы #автоматизация #работастаблицами",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 30.25,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "5a85925b7f8f3dc5b8eee0e1b067d7928b52247be819f7014970d5dfbb354cee"
   }
 ]
