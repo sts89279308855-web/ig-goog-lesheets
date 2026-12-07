@@ -208,3 +208,6 @@
 
 - 2026-12-07 — облачная публикация auto-2026-11-30-clean-controls: https://www.instagram.com/reel/DgnmHV0Nu86/
   media_id=18113471981278942
+
+- 2026-12-08 — облачная публикация auto-2026-12-01-len-check: https://www.instagram.com/reel/DgqWVLLzoyj/
+  media_id=18132187186896575
