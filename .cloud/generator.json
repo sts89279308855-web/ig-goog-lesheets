@@ -1,9 +1,10 @@
 {
-  "status": "running",
+  "status": "generated",
   "generated": [
     "auto-2026-12-15-ceiling-order-multiple"
   ],
   "stock_days": 8,
-  "updated_at": "2026-12-07T16:46:17.016317+05:00",
+  "remaining_topics": 19,
+  "updated_at": "2026-12-07T16:46:19.180596+05:00",
   "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/47813001950"
 }
