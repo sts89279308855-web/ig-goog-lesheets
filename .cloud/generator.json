@@ -1,9 +1,10 @@
 {
-  "status": "running",
+  "status": "generated",
   "generated": [
     "auto-2026-12-16-frequency-order-bands"
   ],
   "stock_days": 8,
-  "updated_at": "2026-12-08T18:13:26.147751+05:00",
+  "remaining_topics": 20,
+  "updated_at": "2026-12-08T18:13:28.620695+05:00",
   "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/48067092628"
 }
