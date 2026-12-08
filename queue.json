@@ -896,7 +896,7 @@
   {
     "id": "auto-2026-12-02-workdays-holiday",
     "date": "2026-12-02",
-    "status": "ready",
+    "status": "published",
     "format": "lesson",
     "title": "Почему в неделе четыре рабочих дня?",
     "source_topic": "workdays-holiday",
@@ -916,7 +916,10 @@
       "speech_tempo": 1.0,
       "synthetic_media_disclosed": true
     },
-    "sha256": "a4de187854f11bba16e92b9a63453315ad91eb2163d37edab1c0cbdf4ec78a07"
+    "sha256": "a4de187854f11bba16e92b9a63453315ad91eb2163d37edab1c0cbdf4ec78a07",
+    "media_id": "18101161103678129",
+    "permalink": "https://www.instagram.com/reel/Dgsyxw5tk8W/",
+    "published_date": "2026-12-09"
   },
   {
     "id": "auto-2026-12-03-left-prefix",
