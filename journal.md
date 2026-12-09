@@ -219,3 +219,6 @@
 
 - 2026-12-09 — облачная публикация auto-2026-12-02-workdays-holiday: https://www.instagram.com/reel/Dgsyxw5tk8W/
   media_id=18101161103678129
+
+- 2026-12-10 — облачная публикация auto-2026-12-03-left-prefix: https://www.instagram.com/reel/Dgvr_JFBGMh/
+  media_id=18425824285154339
