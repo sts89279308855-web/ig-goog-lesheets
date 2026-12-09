@@ -924,7 +924,7 @@
   {
     "id": "auto-2026-12-03-left-prefix",
     "date": "2026-12-03",
-    "status": "ready",
+    "status": "published",
     "format": "short",
     "title": "Выделяем префикс артикула",
     "source_topic": "left-prefix",
@@ -944,7 +944,10 @@
       "speech_tempo": 1.0,
       "synthetic_media_disclosed": true
     },
-    "sha256": "3585b5b511d9b9c7abeae23a95a32ba2426e01b69696dcf6c4962b5a703d8832"
+    "sha256": "3585b5b511d9b9c7abeae23a95a32ba2426e01b69696dcf6c4962b5a703d8832",
+    "media_id": "18425824285154339",
+    "permalink": "https://www.instagram.com/reel/Dgvr_JFBGMh/",
+    "published_date": "2026-12-10"
   },
   {
     "id": "auto-2026-12-04-right-code",
