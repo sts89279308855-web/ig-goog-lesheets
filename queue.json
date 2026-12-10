@@ -1298,5 +1298,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "5973e2ec540a6efc760112807ca77300ddf7213039f4952d09fe867d95d3db1f"
+  },
+  {
+    "id": "auto-2026-12-18-hyperlink-readable-label",
+    "date": "2026-12-18",
+    "status": "ready",
+    "format": "short",
+    "title": "Длинной ссылке — понятное имя",
+    "source_topic": "hyperlink-readable-label",
+    "topic_hash": "9f81578c1bb15c9c03b6db118f39306c3a50f9c46b4bfbdf2733d1d4c95596e8",
+    "video": "reels/auto-2026-12-18-hyperlink-readable-label.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2026-12-18-hyperlink-readable-label.mp4",
+    "caption": "Учебный пример. Google Таблицы, русская локаль, английские функции, разделитель ;.\n\nA2 = https://example.com/ — общедоступная учебная страница. B2 = Пример. В C2:\n=HYPERLINK(A2;B2)\nПолучится ссылка с видимым текстом «Пример» на адрес из A2. Измените B2 на «Открыть пример»: меняется подпись, адрес прежний.\nЕсли B2 пустая, отображается URL. Название не проверяет безопасность адреса и не открывает доступ к закрытому файлу. Сверяйте целевой домен. Реальных заказов и клиентских данных здесь нет.\nСохраните для реестра документов.\n\nОзвучка — синтетическая.",
+    "hashtags": "#googleтаблицы #формулы #автоматизация #работастаблицами",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 30.29,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "9a137725735176dbb2629258e7fd5881cc84e55d7c6c477dd69b665cd38996bd"
   }
 ]
