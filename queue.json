@@ -1273,5 +1273,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "88214551ec0da2c913a0daefe82e9eb742089f452b0cb642766ef9269ef49440"
+  },
+  {
+    "id": "auto-2026-12-17-rank-shared-places",
+    "date": "2026-12-17",
+    "status": "ready",
+    "format": "short",
+    "title": "Почему после первого идёт третье?",
+    "source_topic": "rank-shared-places",
+    "topic_hash": "8dc7ae83b0ce87112cc559b98fe6c089deef65c19adc15256ccb9329fced7fe9",
+    "video": "reels/auto-2026-12-17-rank-shared-places.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2026-12-17-rank-shared-places.mp4",
+    "caption": "Учебный пример. Google Таблицы, русская локаль, английские функции, разделитель ;.\n\nA2:A4: Анна, Борис, Вера. B2:B4: 900, 700, 900 — числовые баллы, больше лучше. В C2:\n=RANK(B2;$B$2:$B$4;0)\nСкопируйте до C4. Места 1, 3, 1: два лучших результата делят первое место. Ноль задаёт убывание, $ фиксирует список.\nЗамените B4 на 800: места 1, 3, 2. При трёх одинаковых баллах у всех место 1. RANK не сортирует строки и не разрешает ничью.\nСохраните перед составлением рейтинга и перешлите тому, кто ищет пропавшее второе место.\n\nОзвучка — синтетическая.",
+    "hashtags": "#googleтаблицы #формулы #автоматизация #работастаблицами",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 31.04,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "5973e2ec540a6efc760112807ca77300ddf7213039f4952d09fe867d95d3db1f"
   }
 ]
