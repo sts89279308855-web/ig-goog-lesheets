@@ -952,7 +952,7 @@
   {
     "id": "auto-2026-12-04-right-code",
     "date": "2026-12-04",
-    "status": "ready",
+    "status": "published",
     "format": "short",
     "title": "Получаем последние цифры кода",
     "source_topic": "right-code",
@@ -972,7 +972,10 @@
       "speech_tempo": 1.0,
       "synthetic_media_disclosed": true
     },
-    "sha256": "e3a61ba5ce2bc97fe1e13f180035358133b71ebd7dc22b503dbe706e6b375262"
+    "sha256": "e3a61ba5ce2bc97fe1e13f180035358133b71ebd7dc22b503dbe706e6b375262",
+    "media_id": "18145418269621803",
+    "permalink": "https://www.instagram.com/reel/DgyeMX_MAmQ/",
+    "published_date": "2026-12-11"
   },
   {
     "id": "auto-2026-12-05-month-end",
