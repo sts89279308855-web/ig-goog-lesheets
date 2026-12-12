@@ -980,7 +980,7 @@
   {
     "id": "auto-2026-12-05-month-end",
     "date": "2026-12-05",
-    "status": "ready",
+    "status": "published",
     "format": "short",
     "title": "Когда закрывается февраль?",
     "source_topic": "month-end",
@@ -1000,7 +1000,10 @@
       "speech_tempo": 1.0,
       "synthetic_media_disclosed": true
     },
-    "sha256": "44fec260f2ae6fbaff20cc56dc0f6c69afce7c435c5d8a9b6042bde2ee257951"
+    "sha256": "44fec260f2ae6fbaff20cc56dc0f6c69afce7c435c5d8a9b6042bde2ee257951",
+    "media_id": "18093754187282177",
+    "permalink": "https://www.instagram.com/reel/Dg1DuIuKcwU/",
+    "published_date": "2026-12-12"
   },
   {
     "id": "auto-2026-12-06-date-age-complete",
