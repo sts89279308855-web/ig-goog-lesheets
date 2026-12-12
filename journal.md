@@ -232,3 +232,6 @@
 
 - 2026-12-12 — облачная публикация auto-2026-12-05-month-end: https://www.instagram.com/reel/Dg1DuIuKcwU/
   media_id=18093754187282177
+
+- 2026-12-13 — облачная публикация auto-2026-12-06-date-age-complete: https://www.instagram.com/reel/Dg3eiZVJTcr/
+  media_id=18104265461424754
