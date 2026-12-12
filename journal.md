@@ -229,3 +229,6 @@
 
 - 2026-12-11 — облачная публикация auto-2026-12-04-right-code: https://www.instagram.com/reel/DgyeMX_MAmQ/
   media_id=18145418269621803
+
+- 2026-12-12 — облачная публикация auto-2026-12-05-month-end: https://www.instagram.com/reel/Dg1DuIuKcwU/
+  media_id=18093754187282177
