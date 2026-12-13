@@ -1036,7 +1036,7 @@
   {
     "id": "auto-2026-12-07-weekday-number",
     "date": "2026-12-07",
-    "status": "ready",
+    "status": "published",
     "format": "short",
     "title": "Какой день недели у поставки?",
     "source_topic": "weekday-number",
@@ -1056,7 +1056,10 @@
       "speech_tempo": 1.0,
       "synthetic_media_disclosed": true
     },
-    "sha256": "768f943866ae437c4352e588c9d818e2274b798da047f30033025dcbfb959391"
+    "sha256": "768f943866ae437c4352e588c9d818e2274b798da047f30033025dcbfb959391",
+    "media_id": "18105291185435293",
+    "permalink": "https://www.instagram.com/reel/Dg6CGTlqpWN/",
+    "published_date": "2026-12-14"
   },
   {
     "id": "auto-2026-12-08-replace-nbsp",
