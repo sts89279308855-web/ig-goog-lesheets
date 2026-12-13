@@ -235,3 +235,6 @@
 
 - 2026-12-13 — облачная публикация auto-2026-12-06-date-age-complete: https://www.instagram.com/reel/Dg3eiZVJTcr/
   media_id=18104265461424754
+
+- 2026-12-14 — облачная публикация auto-2026-12-07-weekday-number: https://www.instagram.com/reel/Dg6CGTlqpWN/
+  media_id=18105291185435293
