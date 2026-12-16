@@ -241,3 +241,6 @@
 
 - 2026-12-16 — облачная публикация auto-2026-12-08-replace-nbsp: https://www.instagram.com/reel/DhBMjNEBMSh/
   media_id=18129716947905593
+
+- 2026-12-17 — облачная публикация auto-2026-12-09-subtotal-visible-sales: https://www.instagram.com/reel/DhBWjPZhI_X/
+  media_id=18186259345434321
