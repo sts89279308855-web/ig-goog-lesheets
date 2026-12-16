@@ -1,7 +1,6 @@
 {
-  "status": "published",
-  "reel_id": "auto-2026-12-09-subtotal-visible-sales",
-  "permalink": "https://www.instagram.com/reel/DhBWjPZhI_X/",
-  "updated_at": "2026-12-17T00:27:36.580986+05:00",
-  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/49884441210"
+  "status": "skipped_already_posted_today",
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T01:20:32.211034+05:00",
+  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/49895618242"
 }
