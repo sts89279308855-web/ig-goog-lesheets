@@ -1092,7 +1092,7 @@
   {
     "id": "auto-2026-12-09-subtotal-visible-sales",
     "date": "2026-12-09",
-    "status": "ready",
+    "status": "published",
     "format": "lesson",
     "title": "Фильтр скрыл строки, а сумма осталась?",
     "source_topic": "subtotal-visible-sales",
@@ -1112,7 +1112,10 @@
       "speech_tempo": 1.054,
       "synthetic_media_disclosed": true
     },
-    "sha256": "b80a327325f4d4a20c4848620f7b9e0a4003a10e0ee92d479f30482007a936db"
+    "sha256": "b80a327325f4d4a20c4848620f7b9e0a4003a10e0ee92d479f30482007a936db",
+    "media_id": "18186259345434321",
+    "permalink": "https://www.instagram.com/reel/DhBWjPZhI_X/",
+    "published_date": "2026-12-17"
   },
   {
     "id": "auto-2026-12-10-exact-case",
