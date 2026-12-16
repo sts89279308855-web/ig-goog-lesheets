@@ -1064,7 +1064,7 @@
   {
     "id": "auto-2026-12-08-replace-nbsp",
     "date": "2026-12-08",
-    "status": "ready",
+    "status": "published",
     "format": "short",
     "title": "Пробел, который пришёл из сайта",
     "source_topic": "replace-nbsp",
@@ -1084,7 +1084,10 @@
       "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
-    "sha256": "35effa9979142a3bb1f1a138b3ee15792c4819cd735acd0d5c112613f5f60597"
+    "sha256": "35effa9979142a3bb1f1a138b3ee15792c4819cd735acd0d5c112613f5f60597",
+    "media_id": "18129716947905593",
+    "permalink": "https://www.instagram.com/reel/DhBMjNEBMSh/",
+    "published_date": "2026-12-16"
   },
   {
     "id": "auto-2026-12-09-subtotal-visible-sales",
