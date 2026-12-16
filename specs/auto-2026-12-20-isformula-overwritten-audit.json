@@ -1,0 +1,19 @@
+{
+  "title": "Вера и формула, которая стала числом",
+  "source_topic": "isformula-overwritten-audit",
+  "format": "lesson",
+  "formula": "=ISFORMULA(D2)",
+  "caption": "Учебный пример. Google Таблицы, русская локаль, английские функции, разделитель ;.\n\nB2:B3 = 3; C2:C3 = 400. В D2 формула =B2*C2, в D3 вручную число 1200. Оба результата 1200.\nВ E2:\n=ISFORMULA(D2)\nСкопируйте в E3. Получится TRUE и FALSE: формула и обычное число.\nИзмените B2 и B3 на 4. D2 станет 1600, D3 останется 1200. Восстановите в D3 =B3*C3: D3 = 1600, E3 = TRUE.\nКрайний случай: =1200 тоже даёт TRUE. ISFORMULA определяет наличие формулы, но не правильность расчёта и не наличие ссылок. Пустая ячейка даёт FALSE. Проверяйте отдельные ячейки, копируя по строкам: передача диапазона не проверяет каждую его ячейку. Перед восстановлением выясните, не было ли ручное значение намеренным.\nСохраните для проверки рабочих файлов. Перешлите коллеге, который вставляет значения поверх формул.\n\nВера — вымышленный рисованный персонаж. Ролик с текстом и музыкой, без озвучки.\n\n#googleтаблицы #формулы #автоматизация #работастаблицами",
+  "validation": {
+    "duration": 63,
+    "width": 720,
+    "height": 1280,
+    "audio": "aac",
+    "layout_checks": "passed",
+    "character": "original vector",
+    "synthetic_media_disclosed": true
+  },
+  "sha256": "cfdb9b61786f50ce022b0227b4b20f666e930e78263faa33fb0499fc592d0fd0",
+  "render_source": "edits/auto-2026-12-20-isformula-overwritten-audit/render.py",
+  "editorial_note": "Manual character edition of reviewed lesson; on-screen text and original instrumental, no narration."
+}

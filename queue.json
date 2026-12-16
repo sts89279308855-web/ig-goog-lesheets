@@ -661,7 +661,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "19898683a15318deea13c14a0e08b1eef5709e6a6a475520e4a7749b36f07389",
@@ -689,7 +689,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "3a82f9722dd284f66ea6b31d2aaf5d0579aec38dd60d1044347e2ebf4b60eedb",
@@ -717,7 +717,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "aafc359cdb26b590186e9aa5c1920d2beb984b8c3abfa50812ac1988a621d5ac",
@@ -745,7 +745,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "f603da0f0f1d473988620fee85a5fcbb29584897c653b474c8cfc0c1f09cb424",
@@ -773,7 +773,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "7436c25dfc3aab8f86b81e1a2aada6546a2b2edf48e92172ba062276d0c5dfa0",
@@ -801,7 +801,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "477220669149dc6fa65b11b4967bc9e640a28bffd3ea01d4d2293e146ac06e3b",
@@ -823,13 +823,13 @@
     "hashtags": "#googleтаблицы #формулы #автоматизация",
     "thumb_offset": 3000,
     "validation": {
-      "duration": 60.0,
+      "duration": 60,
       "width": 720,
       "height": 1280,
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "df46e0cfaa4c9cd1f9734a4bce92c2e3bcc137ffb40deda043df6b76fc35c7af",
@@ -857,7 +857,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "dd2c01066e27a83e098739041960ce07250b626a3b529b96ac8205b484e3647c",
@@ -885,7 +885,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "dc2356db57c205a37661c9a060a2f40e1b03c7d6660149a5064adadaae23a1c8",
@@ -913,7 +913,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "a4de187854f11bba16e92b9a63453315ad91eb2163d37edab1c0cbdf4ec78a07",
@@ -941,7 +941,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "3585b5b511d9b9c7abeae23a95a32ba2426e01b69696dcf6c4962b5a703d8832",
@@ -969,7 +969,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "e3a61ba5ce2bc97fe1e13f180035358133b71ebd7dc22b503dbe706e6b375262",
@@ -997,7 +997,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "44fec260f2ae6fbaff20cc56dc0f6c69afce7c435c5d8a9b6042bde2ee257951",
@@ -1019,13 +1019,13 @@
     "hashtags": "#googleтаблицы #формулы #автоматизация",
     "thumb_offset": 3000,
     "validation": {
-      "duration": 60.0,
+      "duration": 60,
       "width": 720,
       "height": 1280,
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "e88be48ea16d5ac043c67b9c163aeae666bd9fd3b037d937c06f805426d6f436",
@@ -1053,7 +1053,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "768f943866ae437c4352e588c9d818e2274b798da047f30033025dcbfb959391",
@@ -1075,13 +1075,13 @@
     "hashtags": "#googleтаблицы #формулы #автоматизация",
     "thumb_offset": 3000,
     "validation": {
-      "duration": 39.0,
+      "duration": 39,
       "width": 720,
       "height": 1280,
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "35effa9979142a3bb1f1a138b3ee15792c4819cd735acd0d5c112613f5f60597"
@@ -1100,7 +1100,7 @@
     "hashtags": "#GoogleТаблицы #Отчеты #Автоматизация #МалыйБизнес",
     "thumb_offset": 3000,
     "validation": {
-      "duration": 88.0,
+      "duration": 88,
       "width": 720,
       "height": 1280,
       "audio": "aac",
@@ -1131,7 +1131,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "5332290af482d2f7ecb031fe20875197e429d1a6be8134bc43bde408f70d196a"
@@ -1156,7 +1156,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "8445379ead6fadc5e58c4ed8b9cdde65f457513d82d2fd7a764cbffe700d6c17"
@@ -1181,7 +1181,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "c3d03bcf8098278f1f0188d88a4484877474273e0a4c4c915c4ec4a618f45b56"
@@ -1206,7 +1206,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "38e69fc46d034f1a2cc21897b63d460e2a2d75f0de2024f1f158027b937a96e2"
@@ -1231,7 +1231,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "3841beed3ddc2cdab45dd3dbd076aa39f302f9cddabf9c87aed6f98be5dbdb5e"
@@ -1256,7 +1256,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "5a85925b7f8f3dc5b8eee0e1b067d7928b52247be819f7014970d5dfbb354cee"
@@ -1306,7 +1306,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "5973e2ec540a6efc760112807ca77300ddf7213039f4952d09fe867d95d3db1f"
@@ -1331,7 +1331,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "9a137725735176dbb2629258e7fd5881cc84e55d7c6c477dd69b665cd38996bd"
@@ -1356,9 +1356,33 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "e1cef91e985a057b0758915925191a9b893815d172fd7ec703240be3cfb2b866"
+  },
+  {
+    "id": "auto-2026-12-20-isformula-overwritten-audit",
+    "date": "2026-12-20",
+    "status": "ready",
+    "format": "lesson",
+    "title": "Вера и формула, которая стала числом",
+    "source_topic": "isformula-overwritten-audit",
+    "topic_hash": "62332b5af75f36d381d7d1fda70cc067c92246c05f72688aea595e0b489d828b",
+    "video": "reels/auto-2026-12-20-isformula-overwritten-audit.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2026-12-20-isformula-overwritten-audit.mp4",
+    "caption": "Учебный пример. Google Таблицы, русская локаль, английские функции, разделитель ;.\n\nB2:B3 = 3; C2:C3 = 400. В D2 формула =B2*C2, в D3 вручную число 1200. Оба результата 1200.\nВ E2:\n=ISFORMULA(D2)\nСкопируйте в E3. Получится TRUE и FALSE: формула и обычное число.\nИзмените B2 и B3 на 4. D2 станет 1600, D3 останется 1200. Восстановите в D3 =B3*C3: D3 = 1600, E3 = TRUE.\nКрайний случай: =1200 тоже даёт TRUE. ISFORMULA определяет наличие формулы, но не правильность расчёта и не наличие ссылок. Пустая ячейка даёт FALSE. Проверяйте отдельные ячейки, копируя по строкам: передача диапазона не проверяет каждую его ячейку. Перед восстановлением выясните, не было ли ручное значение намеренным.\nСохраните для проверки рабочих файлов. Перешлите коллеге, который вставляет значения поверх формул.\n\nВера — вымышленный рисованный персонаж. Ролик с текстом и музыкой, без озвучки.\n\n#googleтаблицы #формулы #автоматизация #работастаблицами",
+    "hashtags": "#googleтаблицы #формулы #автоматизация #работастаблицами",
+    "thumb_offset": 2000,
+    "validation": {
+      "duration": 63,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "character": "original vector",
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "cfdb9b61786f50ce022b0227b4b20f666e930e78263faa33fb0499fc592d0fd0"
   }
 ]
