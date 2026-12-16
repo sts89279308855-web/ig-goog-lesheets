@@ -238,3 +238,6 @@
 
 - 2026-12-14 — облачная публикация auto-2026-12-07-weekday-number: https://www.instagram.com/reel/Dg6CGTlqpWN/
   media_id=18105291185435293
+
+- 2026-12-16 — облачная публикация auto-2026-12-08-replace-nbsp: https://www.instagram.com/reel/DhBMjNEBMSh/
+  media_id=18129716947905593
