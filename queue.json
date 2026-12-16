@@ -1384,5 +1384,27 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "cfdb9b61786f50ce022b0227b4b20f666e930e78263faa33fb0499fc592d0fd0"
+  },
+  {
+    "id": "manual-2026-12-20-vika-moysklad-report",
+    "date": "2026-12-20",
+    "status": "ready",
+    "format": "short",
+    "title": "Вика: один отчёт по трём магазинам",
+    "video": "reels/manual-2026-12-20-vika-moysklad-report.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/manual-2026-12-20-vika-moysklad-report.mp4",
+    "caption": "Три магазина, а отчёт один. Вика подключила МойСклад к Google Таблицам: выбирает магазин и период, смотрит продажи и возвраты. Расходы, которых нет в МойСклад, добавляет в таблицу отдельно.\n\nКакой отчёт у вас до сих пор собирается вручную?\n\nВика — вымышленный персонаж. Кадры созданы с помощью ИИ, данные демонстрационные.",
+    "hashtags": "#GoogleТаблицы #МойСклад #Автоматизация #Отчёты",
+    "thumb_offset": 11500,
+    "validation": {
+      "duration": 21,
+      "width": 720,
+      "height": 1280,
+      "video_codec": "h264",
+      "audio": "none",
+      "layout_checks": "passed",
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "a7844ec464afa18bf5451b54e9135d5e3bc31ccde8817674a45bdc32a1497d41"
   }
 ]
