@@ -1434,5 +1434,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "d407e921f9bfcb02d81db22c383eb302a2550d0540da9ef83d1f3f1b681c4965"
+  },
+  {
+    "id": "auto-2026-12-22-regex-code-contract",
+    "date": "2026-12-22",
+    "status": "ready",
+    "format": "short",
+    "title": "Код похож на правильный. А таблица его не принимает",
+    "source_topic": "regex-code-contract",
+    "topic_hash": "8c50ab406a5ec28a8b4a9a5499d685582ffcad71438e1f993353d77ba9c23dd7",
+    "video": "reels/auto-2026-12-22-regex-code-contract.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2026-12-22-regex-code-contract.mp4",
+    "caption": "Семь символов ещё не означают правильный код. Проверим структуру целиком.\n\nУчебный пример. Google Таблицы, русская локаль, английские функции, разделитель ;. Правило для демонстрационного каталога: две ЗАГЛАВНЫЕ латинские буквы, дефис и четыре цифры.\nA2: AB-0123. В B2:\n=REGEXMATCH(A2;\"^[A-Z]{2}-[0-9]{4}$\")\nПолучится TRUE. Замените A2 на AB-123 — FALSE: только три цифры. ab-0123 — тоже FALSE: другой регистр.\n\nКрайний случай: АB-0123, где первая А кириллическая, — FALSE, хотя внешне похожа на латинскую. Пробел в начале или конце тоже нарушает правило. ^ и $ требуют совпадения всей строки, а не фрагмента.\n\nВходные коды храните текстом: REGEXMATCH принимает текст, не числа. Пустая строка не подходит. Это правило формата, а не проверка существования кода в справочнике и не исправление ошибок.\n\nСохраните для приёмки реестров и перешлите коллеге, который проверяет коды только по длине.\nОзвучка — синтетическая.",
+    "hashtags": "#googleтаблицы #формулы #данные #автоматизация",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 34.75,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "37c2f1da28b9e7307d96af091f66d1f1301c9343f49c0a49bba3788add4f433f"
   }
 ]
