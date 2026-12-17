@@ -1120,7 +1120,7 @@
   {
     "id": "auto-2026-12-10-exact-case",
     "date": "2026-12-10",
-    "status": "ready",
+    "status": "published",
     "format": "short",
     "title": "С виду одинаковые коды",
     "source_topic": "exact-case",
@@ -1140,7 +1140,10 @@
       "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
-    "sha256": "5332290af482d2f7ecb031fe20875197e429d1a6be8134bc43bde408f70d196a"
+    "sha256": "5332290af482d2f7ecb031fe20875197e429d1a6be8134bc43bde408f70d196a",
+    "media_id": "18118416488203069",
+    "permalink": "https://www.instagram.com/reel/DhD-y9LB6Nz/",
+    "published_date": "2026-12-18"
   },
   {
     "id": "auto-2026-12-11-mod-boxes",
