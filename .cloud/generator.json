@@ -1,6 +1,9 @@
 {
-  "status": "failed",
-  "message": "Speech synthesis failed at scene 3: service_error",
-  "updated_at": "2026-12-16T18:35:50.409337+05:00",
-  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/49808836678"
+  "status": "running",
+  "generated": [
+    "auto-2026-12-22-regex-code-contract"
+  ],
+  "stock_days": 8,
+  "updated_at": "2026-12-17T13:38:19.591096+05:00",
+  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/50011414337"
 }
