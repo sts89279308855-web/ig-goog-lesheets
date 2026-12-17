@@ -244,3 +244,6 @@
 
 - 2026-12-17 — облачная публикация auto-2026-12-09-subtotal-visible-sales: https://www.instagram.com/reel/DhBWjPZhI_X/
   media_id=18186259345434321
+
+- 2026-12-18 — облачная публикация auto-2026-12-10-exact-case: https://www.instagram.com/reel/DhD-y9LB6Nz/
+  media_id=18118416488203069
