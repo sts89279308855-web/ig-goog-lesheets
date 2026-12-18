@@ -1148,7 +1148,7 @@
   {
     "id": "auto-2026-12-11-mod-boxes",
     "date": "2026-12-11",
-    "status": "ready",
+    "status": "published",
     "format": "short",
     "title": "Пять штук не влезли в коробки",
     "source_topic": "mod-boxes",
@@ -1168,7 +1168,10 @@
       "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
-    "sha256": "8445379ead6fadc5e58c4ed8b9cdde65f457513d82d2fd7a764cbffe700d6c17"
+    "sha256": "8445379ead6fadc5e58c4ed8b9cdde65f457513d82d2fd7a764cbffe700d6c17",
+    "media_id": "18122524874152149",
+    "permalink": "https://www.instagram.com/reel/DhGkCHyiALE/",
+    "published_date": "2026-12-19"
   },
   {
     "id": "auto-2026-12-12-split-shipment-code",
