@@ -247,3 +247,6 @@
 
 - 2026-12-18 — облачная публикация auto-2026-12-10-exact-case: https://www.instagram.com/reel/DhD-y9LB6Nz/
   media_id=18118416488203069
+
+- 2026-12-19 — облачная публикация auto-2026-12-11-mod-boxes: https://www.instagram.com/reel/DhGkCHyiALE/
+  media_id=18122524874152149
