@@ -1,7 +1,6 @@
 {
-  "status": "published",
-  "reel_id": "auto-2026-12-12-split-shipment-code",
-  "permalink": "https://www.instagram.com/reel/DhJDq51BNCz/",
-  "updated_at": "2026-12-20T00:16:30.361328+05:00",
-  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/50528587492"
+  "status": "skipped_already_posted_today",
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20T00:51:44.564486+05:00",
+  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/50532208451"
 }
