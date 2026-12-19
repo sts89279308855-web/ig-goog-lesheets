@@ -250,3 +250,6 @@
 
 - 2026-12-19 — облачная публикация auto-2026-12-11-mod-boxes: https://www.instagram.com/reel/DhGkCHyiALE/
   media_id=18122524874152149
+
+- 2026-12-20 — облачная публикация auto-2026-12-12-split-shipment-code: https://www.instagram.com/reel/DhJDq51BNCz/
+  media_id=18139021489688584
