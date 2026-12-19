@@ -1176,7 +1176,7 @@
   {
     "id": "auto-2026-12-12-split-shipment-code",
     "date": "2026-12-12",
-    "status": "ready",
+    "status": "published",
     "format": "short",
     "title": "Поставщик склеил склад и ячейку",
     "source_topic": "split-shipment-code",
@@ -1196,7 +1196,10 @@
       "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
-    "sha256": "c3d03bcf8098278f1f0188d88a4484877474273e0a4c4c915c4ec4a618f45b56"
+    "sha256": "c3d03bcf8098278f1f0188d88a4484877474273e0a4c4c915c4ec4a618f45b56",
+    "media_id": "18139021489688584",
+    "permalink": "https://www.instagram.com/reel/DhJDq51BNCz/",
+    "published_date": "2026-12-20"
   },
   {
     "id": "auto-2026-12-13-transpose-linked-layout",
