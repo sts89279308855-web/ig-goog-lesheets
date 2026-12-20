@@ -1204,7 +1204,7 @@
   {
     "id": "auto-2026-12-13-transpose-linked-layout",
     "date": "2026-12-13",
-    "status": "ready",
+    "status": "published",
     "format": "lesson",
     "title": "Поверните таблицу, сохранив связь с данными",
     "source_topic": "transpose-linked-layout",
@@ -1224,7 +1224,10 @@
       "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
-    "sha256": "38e69fc46d034f1a2cc21897b63d460e2a2d75f0de2024f1f158027b937a96e2"
+    "sha256": "38e69fc46d034f1a2cc21897b63d460e2a2d75f0de2024f1f158027b937a96e2",
+    "media_id": "18133283105292813",
+    "permalink": "https://www.instagram.com/reel/DhLqg88hEnm/",
+    "published_date": "2026-12-21"
   },
   {
     "id": "auto-2026-12-14-abs-stock-gap",
