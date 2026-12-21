@@ -1,10 +1,11 @@
 {
-  "status": "running",
+  "status": "generated",
   "generated": [
     "auto-2026-12-24-max-minimum-invoice",
     "auto-2026-12-25-min-bonus-cap"
   ],
   "stock_days": 8,
-  "updated_at": "2026-12-21T20:55:51.088070+05:00",
+  "remaining_topics": 20,
+  "updated_at": "2026-12-21T20:55:52.496644+05:00",
   "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/50838672618"
 }
