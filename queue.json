@@ -1496,5 +1496,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "eedce473543fa12a80b2e28461ca3fa9e3da9265125e592dc9e78ca33893880c"
+  },
+  {
+    "id": "auto-2026-12-24-max-minimum-invoice",
+    "date": "2026-12-24",
+    "status": "ready",
+    "format": "short",
+    "title": "Сумма меньше минимального заказа?",
+    "source_topic": "max-minimum-invoice",
+    "topic_hash": "a09d1c061dffc147f3de30b3afcd3f7e4a9e6b24bacaf77959315608116ee855",
+    "video": "reels/auto-2026-12-24-max-minimum-invoice.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2026-12-24-max-minimum-invoice.mp4",
+    "caption": "Учебный пример. Google Таблицы, русская локаль, английские функции, разделитель ;.\n\nB2 = 700 — сумма. C2 = 1000 — минимум. D2:\n=MAX(B2;C2)\nD2 = 1000. При B2 = 1300 результат 1300.\n\nПри B2 = 1000 ответ 1000. Числа ≥ 0; валюта одна. Это заданное правило, не начисление без согласия.\n\nСохраните и перешлите коллеге, которому пригодится этот расчёт. Озвучка — синтетическая.",
+    "hashtags": "#googleтаблицы #формулы #автоматизация #учет",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 28.67,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "39692b77f8293e5a76a39164534f634069d1dfc47fe0d1f8de69c41aef1b96c6"
   }
 ]
