@@ -1232,7 +1232,7 @@
   {
     "id": "auto-2026-12-14-abs-stock-gap",
     "date": "2026-12-14",
-    "status": "ready",
+    "status": "published",
     "format": "short",
     "title": "Недостача и излишек: сколько штук не сходится?",
     "source_topic": "abs-stock-gap",
@@ -1252,7 +1252,10 @@
       "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
-    "sha256": "3841beed3ddc2cdab45dd3dbd076aa39f302f9cddabf9c87aed6f98be5dbdb5e"
+    "sha256": "3841beed3ddc2cdab45dd3dbd076aa39f302f9cddabf9c87aed6f98be5dbdb5e",
+    "media_id": "18042719708855209",
+    "permalink": "https://www.instagram.com/reel/DhOUfWuiSXo/",
+    "published_date": "2026-12-22"
   },
   {
     "id": "auto-2026-12-15-ceiling-order-multiple",
