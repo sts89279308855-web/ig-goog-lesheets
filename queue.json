@@ -1471,5 +1471,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "37c2f1da28b9e7307d96af091f66d1f1301c9343f49c0a49bba3788add4f433f"
+  },
+  {
+    "id": "auto-2026-12-23-running-cash-range",
+    "date": "2026-12-23",
+    "status": "ready",
+    "format": "lesson",
+    "title": "Общий итог верный. А когда ушли в минус?",
+    "source_topic": "running-cash-range",
+    "topic_hash": "423f2f0094de1cba374ebafc4c36c90a35377177416095ee3f2822998cad850e",
+    "video": "reels/auto-2026-12-23-running-cash-range.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2026-12-23-running-cash-range.mp4",
+    "caption": "Учебный пример. Google Таблицы, русская локаль, английские функции, разделитель ;.\n\nВ B2:B5 числа: 1000, -300, -900, 500. Начальный остаток 0. В C2 =SUM($B$2:B2), скопируйте до C5. Остатки: 1000, 700, -200, 300. Конечный плюс не отменяет промежуточный минус. Измените B4 на -600: остатки 1000, 700, 100, 600. Первая граница $B$2 закреплена, вторая расширяется до текущей строки. Порядок строк — хронологический. Пустая сумма игнорируется SUM, но не означает подтверждённый ноль; неизвестные операции сначала заполните. Это учебная арифметика без реальных денежных операций.\n\nСохраните и перешлите коллеге. Озвучка — синтетическая.",
+    "hashtags": "#googleтаблицы #формулы #урок #автоматизация",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 64.79,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "eedce473543fa12a80b2e28461ca3fa9e3da9265125e592dc9e78ca33893880c"
   }
 ]
