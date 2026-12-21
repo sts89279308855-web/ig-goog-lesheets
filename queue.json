@@ -1521,5 +1521,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "39692b77f8293e5a76a39164534f634069d1dfc47fe0d1f8de69c41aef1b96c6"
+  },
+  {
+    "id": "auto-2026-12-25-min-bonus-cap",
+    "date": "2026-12-25",
+    "status": "ready",
+    "format": "short",
+    "title": "Бонус выше установленного лимита?",
+    "source_topic": "min-bonus-cap",
+    "topic_hash": "dd4adc1cda99b3dacb757508da7583f440968cd6ae88ae63b43c09d7970d6a98",
+    "video": "reels/auto-2026-12-25-min-bonus-cap.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2026-12-25-min-bonus-cap.mp4",
+    "caption": "Учебный пример. Google Таблицы, русская локаль, английские функции, разделитель ;.\n\nB2 = 3500 — расчётный бонус. C2 = 3000 — лимит. D2:\n=MIN(B2;C2)\nD2 = 3000. При B2 = 2500 результат 2500.\n\nПри B2 = 0 ответ 0. Числа ≥ 0. Условия премирования задаются отдельно.\n\nСохраните и перешлите коллеге, которому пригодится этот расчёт. Озвучка — синтетическая.",
+    "hashtags": "#googleтаблицы #формулы #автоматизация #учет",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 30.17,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "31c6bab785be10f46792d7f7e91bc144a66a2dd9ab50152eeb6165da80c5a0ca"
   }
 ]
