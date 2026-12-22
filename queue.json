@@ -1260,7 +1260,7 @@
   {
     "id": "auto-2026-12-15-ceiling-order-multiple",
     "date": "2026-12-15",
-    "status": "ready",
+    "status": "published",
     "format": "short",
     "title": "Нужно 23 штуки. Продают по шесть",
     "source_topic": "ceiling-order-multiple",
@@ -1280,7 +1280,10 @@
       "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
-    "sha256": "5a85925b7f8f3dc5b8eee0e1b067d7928b52247be819f7014970d5dfbb354cee"
+    "sha256": "5a85925b7f8f3dc5b8eee0e1b067d7928b52247be819f7014970d5dfbb354cee",
+    "media_id": "18065208176655507",
+    "permalink": "https://www.instagram.com/reel/DhQ2dNNBVMS/",
+    "published_date": "2026-12-23"
   },
   {
     "id": "auto-2026-12-16-frequency-order-bands",
