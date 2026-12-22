@@ -267,3 +267,6 @@
 
 - 2026-12-22 — облачная публикация auto-2026-12-14-abs-stock-gap: https://www.instagram.com/reel/DhOUfWuiSXo/
   media_id=18042719708855209
+
+- 2026-12-23 — облачная публикация auto-2026-12-15-ceiling-order-multiple: https://www.instagram.com/reel/DhQ2dNNBVMS/
+  media_id=18065208176655507
