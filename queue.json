@@ -1577,5 +1577,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "caa8cc251c7c07e1dc9266a6a3d9075821cbd1484ae3d342dca24ba89c9a5b90"
+  },
+  {
+    "id": "auto-2026-12-27-date-normalization-check",
+    "date": "2026-12-27",
+    "status": "ready",
+    "format": "lesson",
+    "title": "DATE создала дату. Значит ввод правильный?",
+    "source_topic": "date-normalization-check",
+    "topic_hash": "1984a7869995331ff4d917773a362b329156e3207ed3e0e074528b1eaf83875b",
+    "video": "reels/auto-2026-12-27-date-normalization-check.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2026-12-27-date-normalization-check.mp4",
+    "caption": "Учебный пример. Google Таблицы, русская локаль, английские функции, разделитель ;.\n\nA2 = 2026, B2 = 2, C2 = 29. В D2 =DATE(A2;B2;C2): получится 01.03.2026, потому что 2026 не високосный. DATE нормализует выход за границы месяца. Проверка в E2: =AND(YEAR(D2)=A2;MONTH(D2)=B2;DAY(D2)=C2) → FALSE. Измените A2 на 2028: D2 = 29.02.2028, E2 = TRUE. Измените B2 на 13: дата перейдёт в следующий год, проверка FALSE. Для этого примера используйте целые годы 1900–9999, месяцы 1–12 и дни 1–31; отсутствие значения и текст проверяйте отдельно до расчёта. Проверка обратных компонентов — не универсальный валидатор произвольного ввода.\n\nСохраните и перешлите коллеге. Озвучка — синтетическая.",
+    "hashtags": "#googleтаблицы #формулы #урок #автоматизация",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 88.0,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.102,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "5a104ef1f259c946a806d80a6200949999d50f7e02caf0115edaedecd6051bc5"
   }
 ]
