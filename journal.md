@@ -270,3 +270,6 @@
 
 - 2026-12-23 — облачная публикация auto-2026-12-15-ceiling-order-multiple: https://www.instagram.com/reel/DhQ2dNNBVMS/
   media_id=18065208176655507
+
+- 2026-12-24 — облачная публикация auto-2026-12-16-frequency-order-bands: https://www.instagram.com/reel/DhTZH1bMsJX/
+  media_id=18174565702518223
