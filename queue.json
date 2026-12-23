@@ -1552,5 +1552,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "31c6bab785be10f46792d7f7e91bc144a66a2dd9ab50152eeb6165da80c5a0ca"
+  },
+  {
+    "id": "auto-2026-12-26-count-numeric-prices",
+    "date": "2026-12-26",
+    "status": "ready",
+    "format": "short",
+    "title": "Ноль — цена. Пусто — ещё нет",
+    "source_topic": "count-numeric-prices",
+    "topic_hash": "c4450e35d8b2e0616ef94e12f207e5c01e39e9d03c63038a3081c4729f9a0a4f",
+    "video": "reels/auto-2026-12-26-count-numeric-prices.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2026-12-26-count-numeric-prices.mp4",
+    "caption": "Учебный пример. Google Таблицы, русская локаль, английские функции, разделитель ;.\n\nB2:B5: число 100, число 0, пусто, текст нет. D2:\n=COUNT(B2:B5)\nD2 = 2: учтены два числовых значения.\n\nЗамените нет числом 50 → 3. Текстовое число не считается числом; проверяйте тип данных.\n\nСохраните и перешлите коллеге, которому пригодится этот расчёт. Озвучка — синтетическая.",
+    "hashtags": "#googleтаблицы #формулы #автоматизация #учет",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 30.17,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "caa8cc251c7c07e1dc9266a6a3d9075821cbd1484ae3d342dca24ba89c9a5b90"
   }
 ]
