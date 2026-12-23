@@ -1288,7 +1288,7 @@
   {
     "id": "auto-2026-12-16-frequency-order-bands",
     "date": "2026-12-16",
-    "status": "ready",
+    "status": "published",
     "format": "lesson",
     "title": "Пять заказов: сколько в каждой группе?",
     "source_topic": "frequency-order-bands",
@@ -1308,7 +1308,10 @@
       "speech_tempo": 1.098,
       "synthetic_media_disclosed": true
     },
-    "sha256": "88214551ec0da2c913a0daefe82e9eb742089f452b0cb642766ef9269ef49440"
+    "sha256": "88214551ec0da2c913a0daefe82e9eb742089f452b0cb642766ef9269ef49440",
+    "media_id": "18174565702518223",
+    "permalink": "https://www.instagram.com/reel/DhTZH1bMsJX/",
+    "published_date": "2026-12-24"
   },
   {
     "id": "auto-2026-12-17-rank-shared-places",
