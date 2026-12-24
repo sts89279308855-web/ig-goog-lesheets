@@ -1476,7 +1476,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "37c2f1da28b9e7307d96af091f66d1f1301c9343f49c0a49bba3788add4f433f"
@@ -1501,7 +1501,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "eedce473543fa12a80b2e28461ca3fa9e3da9265125e592dc9e78ca33893880c"
@@ -1526,7 +1526,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "39692b77f8293e5a76a39164534f634069d1dfc47fe0d1f8de69c41aef1b96c6"
@@ -1551,7 +1551,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "31c6bab785be10f46792d7f7e91bc144a66a2dd9ab50152eeb6165da80c5a0ca"
@@ -1576,7 +1576,7 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "caa8cc251c7c07e1dc9266a6a3d9075821cbd1484ae3d342dca24ba89c9a5b90"
@@ -1595,7 +1595,7 @@
     "hashtags": "#googleтаблицы #формулы #урок #автоматизация",
     "thumb_offset": 3000,
     "validation": {
-      "duration": 88.0,
+      "duration": 88,
       "width": 720,
       "height": 1280,
       "audio": "aac",
@@ -1605,5 +1605,27 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "5a104ef1f259c946a806d80a6200949999d50f7e02caf0115edaedecd6051bc5"
+  },
+  {
+    "id": "manual-2026-12-28-vika-stock-by-point",
+    "date": "2026-12-28",
+    "status": "ready",
+    "format": "short",
+    "title": "Вика: на складе 24 штуки, в магазине 0",
+    "video": "reels/manual-2026-12-28-vika-stock-by-point.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/manual-2026-12-28-vika-stock-by-point.mp4",
+    "caption": "Общий остаток не показывает, где товара не хватает. В отчёте по точкам из МойСклад видно: центральный склад — 24 шт., магазин — 0. Можно рассмотреть перемещение 8 шт. со склада после проверки потребности и доступности товара. Это учебный пример, не автоматическая операция.\n\nКак вы сейчас проверяете остатки по точкам?\n\nВика — вымышленный персонаж. Кадры созданы с помощью ИИ, данные демонстрационные.",
+    "hashtags": "#GoogleТаблицы #МойСклад #Учет #Склад",
+    "thumb_offset": 1000,
+    "validation": {
+      "duration": 15,
+      "width": 1080,
+      "height": 1920,
+      "video_codec": "h264",
+      "audio": "none",
+      "layout_checks": "passed",
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "f12eb6e8ccdb489ae8029ea6c57575b6a8c0805d347b3fd0c45a3f582e497a25"
   }
 ]
