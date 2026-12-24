@@ -1316,7 +1316,7 @@
   {
     "id": "auto-2026-12-17-rank-shared-places",
     "date": "2026-12-17",
-    "status": "ready",
+    "status": "published",
     "format": "short",
     "title": "Почему после первого идёт третье?",
     "source_topic": "rank-shared-places",
@@ -1336,7 +1336,10 @@
       "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
-    "sha256": "5973e2ec540a6efc760112807ca77300ddf7213039f4952d09fe867d95d3db1f"
+    "sha256": "5973e2ec540a6efc760112807ca77300ddf7213039f4952d09fe867d95d3db1f",
+    "media_id": "18127619302943196",
+    "permalink": "https://www.instagram.com/reel/DhV9Rh4uKFn/",
+    "published_date": "2026-12-25"
   },
   {
     "id": "auto-2026-12-18-hyperlink-readable-label",
