@@ -273,3 +273,6 @@
 
 - 2026-12-24 — облачная публикация auto-2026-12-16-frequency-order-bands: https://www.instagram.com/reel/DhTZH1bMsJX/
   media_id=18174565702518223
+
+- 2026-12-25 — облачная публикация auto-2026-12-17-rank-shared-places: https://www.instagram.com/reel/DhV9Rh4uKFn/
+  media_id=18127619302943196
