@@ -1627,5 +1627,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "f12eb6e8ccdb489ae8029ea6c57575b6a8c0805d347b3fd0c45a3f582e497a25"
+  },
+  {
+    "id": "auto-2026-12-29-rept-stock-indicator",
+    "date": "2026-12-29",
+    "status": "ready",
+    "format": "short",
+    "title": "Пять отметок без ручного рисования",
+    "source_topic": "rept-stock-indicator",
+    "topic_hash": "93fd3a10f7a5eb63c0f88fd285b29df909ad629820f2558400a10c6706e89011",
+    "video": "reels/auto-2026-12-29-rept-stock-indicator.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2026-12-29-rept-stock-indicator.mp4",
+    "caption": "Учебный пример. Google Таблицы, русская локаль, английские функции, разделитель ;.\n\nB2 = 5 — целое число от 0 до 10. C2:\n=REPT(\"■\";B2)\nC2 = ■■■■■. При B2 = 2 ответ ■■.\n\nПри B2 = 0 пустой текст. Используйте целые 0–10; большие повторы перегружают ячейку.\n\nСохраните и перешлите коллеге, которому пригодится этот расчёт. Озвучка — синтетическая.",
+    "hashtags": "#googleтаблицы #формулы #автоматизация #учет",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 30.96,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "3e900f7846b1e02c2763727b2db0a000811e016dad12fd46ced2445e889d9e0d"
   }
 ]
