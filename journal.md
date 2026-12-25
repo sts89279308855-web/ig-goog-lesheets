@@ -276,3 +276,6 @@
 
 - 2026-12-25 — облачная публикация auto-2026-12-17-rank-shared-places: https://www.instagram.com/reel/DhV9Rh4uKFn/
   media_id=18127619302943196
+
+- 2026-12-26 — облачная публикация auto-2026-12-18-hyperlink-readable-label: https://www.instagram.com/reel/DhYgs1pt0hC/
+  media_id=17933101785428088
