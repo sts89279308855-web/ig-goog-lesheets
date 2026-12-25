@@ -1,6 +1,6 @@
 {
   "status": "failed",
-  "message": "Speech synthesis failed at scene 2: service_error",
-  "updated_at": "2026-12-24T14:02:12.153340+05:00",
-  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/51550546693"
+  "message": "Video duration outside teaching format: 107.125",
+  "updated_at": "2026-12-25T14:13:23.935041+05:00",
+  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/51760629188"
 }
