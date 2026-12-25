@@ -1344,7 +1344,7 @@
   {
     "id": "auto-2026-12-18-hyperlink-readable-label",
     "date": "2026-12-18",
-    "status": "ready",
+    "status": "published",
     "format": "short",
     "title": "Длинной ссылке — понятное имя",
     "source_topic": "hyperlink-readable-label",
@@ -1364,7 +1364,10 @@
       "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
-    "sha256": "9a137725735176dbb2629258e7fd5881cc84e55d7c6c477dd69b665cd38996bd"
+    "sha256": "9a137725735176dbb2629258e7fd5881cc84e55d7c6c477dd69b665cd38996bd",
+    "media_id": "17933101785428088",
+    "permalink": "https://www.instagram.com/reel/DhYgs1pt0hC/",
+    "published_date": "2026-12-26"
   },
   {
     "id": "auto-2026-12-19-median-delivery-outlier",
