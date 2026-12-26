@@ -279,3 +279,6 @@
 
 - 2026-12-26 — облачная публикация auto-2026-12-18-hyperlink-readable-label: https://www.instagram.com/reel/DhYgs1pt0hC/
   media_id=17933101785428088
+
+- 2026-12-27 — облачная публикация auto-2026-12-19-median-delivery-outlier: https://www.instagram.com/reel/DhbIBxPsnDv/
+  media_id=18138941581879457
