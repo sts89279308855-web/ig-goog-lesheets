@@ -1657,9 +1657,32 @@
       "audio": "aac",
       "layout_checks": "passed",
       "voice": "ru-RU-SvetlanaNeural",
-      "speech_tempo": 1.0,
+      "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
     "sha256": "3e900f7846b1e02c2763727b2db0a000811e016dad12fd46ced2445e889d9e0d"
+  },
+  {
+    "id": "manual-2026-12-30-vika-cafe-cash-mugs",
+    "date": "2026-12-30",
+    "status": "ready",
+    "format": "short",
+    "title": "Вика: куда делись деньги из кофейни?",
+    "video": "reels/manual-2026-12-30-vika-cafe-cash-mugs.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/manual-2026-12-30-vika-cafe-cash-mugs.mp4",
+    "caption": "Кофейня полная, а свободных денег почти нет? Вика сверяет продажи и закупки: часть денег ушла в запас товара. Выручка, прибыль и остаток денег — разные показатели.\n\nСвязка МойСклад и Google Таблиц помогает видеть продажи, закупки и остатки в одном отчёте. Напишите «ПРИБЫЛЬ», если хотите разобраться в цифрах своего бизнеса.\n\nВымышленный пример. Персонажи, изображения и озвучка созданы с помощью ИИ.",
+    "hashtags": "#GoogleТаблицы #МойСклад #Автоматизация #Учет",
+    "thumb_offset": 6000,
+    "validation": {
+      "duration": 9.9,
+      "width": 1080,
+      "height": 1920,
+      "video_codec": "h264",
+      "audio": "aac",
+      "voice": "Chatterbox Multilingual V3",
+      "layout_checks": "passed",
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "ae3551592308a0b5c7b78834c821a40d14d372d68445e8a9a5d383563c5a2fe3"
   }
 ]
