@@ -1372,7 +1372,7 @@
   {
     "id": "auto-2026-12-19-median-delivery-outlier",
     "date": "2026-12-19",
-    "status": "ready",
+    "status": "published",
     "format": "short",
     "title": "Доставляют за три дня. Откуда среднее десять?",
     "source_topic": "median-delivery-outlier",
@@ -1392,7 +1392,10 @@
       "speech_tempo": 1,
       "synthetic_media_disclosed": true
     },
-    "sha256": "e1cef91e985a057b0758915925191a9b893815d172fd7ec703240be3cfb2b866"
+    "sha256": "e1cef91e985a057b0758915925191a9b893815d172fd7ec703240be3cfb2b866",
+    "media_id": "18138941581879457",
+    "permalink": "https://www.instagram.com/reel/DhbIBxPsnDv/",
+    "published_date": "2026-12-27"
   },
   {
     "id": "auto-2026-12-20-isformula-overwritten-audit",
