@@ -282,3 +282,6 @@
 
 - 2026-12-27 — облачная публикация auto-2026-12-19-median-delivery-outlier: https://www.instagram.com/reel/DhbIBxPsnDv/
   media_id=18138941581879457
+
+- 2026-12-28 — облачная публикация manual-2026-12-20-vika-moysklad-report: https://www.instagram.com/reel/Dhdu891TzLT/
+  media_id=18197315305406494
