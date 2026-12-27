@@ -1684,5 +1684,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "ae3551592308a0b5c7b78834c821a40d14d372d68445e8a9a5d383563c5a2fe3"
+  },
+  {
+    "id": "auto-2026-12-31-char-address-lines",
+    "date": "2026-12-31",
+    "status": "ready",
+    "format": "short",
+    "title": "Две строки адреса в одной ячейке",
+    "source_topic": "char-address-lines",
+    "topic_hash": "92ec476bd97302cbb74bdcfff3fdf733df40bbe8d7da0050df776f19caa6f5e3",
+    "video": "reels/auto-2026-12-31-char-address-lines.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2026-12-31-char-address-lines.mp4",
+    "caption": "Учебный пример. Google Таблицы, русская локаль, английские функции, разделитель ;.\n\nA2 = ООО Пример. B2 = Москва. В C2:\n=IF(B2=\"\";A2;A2&CHAR(10)&B2)\nРезультат C2 состоит из двух строк: «ООО Пример» и «Москва». Замените B2 на Тула — вторая строка станет «Тула». CHAR(10) — символ перевода строки.\n\nB2 пусто → только A2. Включите перенос текста; высота строки должна позволять две строки.\n\nСохраните и перешлите коллеге, которому пригодится этот расчёт. Озвучка — синтетическая.",
+    "hashtags": "#googleтаблицы #формулы #автоматизация #учет",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 28.88,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "6bd4e85cb6bf2e06e6c2c5bcd4e5d77dfb270647b63d3dcf56e61a8d60044140"
   }
 ]
