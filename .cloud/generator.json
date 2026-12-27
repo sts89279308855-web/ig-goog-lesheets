@@ -1,6 +1,9 @@
 {
-  "status": "failed",
-  "message": "Video duration outside teaching format: 107.125",
-  "updated_at": "2026-12-26T13:46:55.770450+05:00",
-  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/51923725189"
+  "status": "running",
+  "generated": [
+    "auto-2026-12-31-char-address-lines"
+  ],
+  "stock_days": 8,
+  "updated_at": "2026-12-27T14:01:33.626797+05:00",
+  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/52084695594"
 }
