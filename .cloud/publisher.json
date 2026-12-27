@@ -1,7 +1,6 @@
 {
-  "status": "published",
-  "reel_id": "manual-2026-12-20-vika-moysklad-report",
-  "permalink": "https://www.instagram.com/reel/Dhdu891TzLT/",
-  "updated_at": "2026-12-28T00:59:31.691945+05:00",
-  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/52163375700"
+  "status": "skipped_already_posted_today",
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T01:43:11.905624+05:00",
+  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/52168713316"
 }
