@@ -1424,7 +1424,7 @@
   {
     "id": "manual-2026-12-20-vika-moysklad-report",
     "date": "2026-12-20",
-    "status": "ready",
+    "status": "published",
     "format": "short",
     "title": "Вика: один отчёт по трём магазинам",
     "video": "reels/manual-2026-12-20-vika-moysklad-report.mp4",
@@ -1441,7 +1441,10 @@
       "layout_checks": "passed",
       "synthetic_media_disclosed": true
     },
-    "sha256": "a7844ec464afa18bf5451b54e9135d5e3bc31ccde8817674a45bdc32a1497d41"
+    "sha256": "a7844ec464afa18bf5451b54e9135d5e3bc31ccde8817674a45bdc32a1497d41",
+    "media_id": "18197315305406494",
+    "permalink": "https://www.instagram.com/reel/Dhdu891TzLT/",
+    "published_date": "2026-12-28"
   },
   {
     "id": "manual-2026-12-21-vika-revenue-expenses",
