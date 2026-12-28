@@ -1449,7 +1449,7 @@
   {
     "id": "manual-2026-12-21-vika-revenue-expenses",
     "date": "2026-12-21",
-    "status": "ready",
+    "status": "published",
     "format": "short",
     "title": "Вика: куда уходит выручка",
     "video": "reels/manual-2026-12-21-vika-revenue-expenses.mp4",
@@ -1466,7 +1466,10 @@
       "layout_checks": "passed",
       "synthetic_media_disclosed": true
     },
-    "sha256": "d407e921f9bfcb02d81db22c383eb302a2550d0540da9ef83d1f3f1b681c4965"
+    "sha256": "d407e921f9bfcb02d81db22c383eb302a2550d0540da9ef83d1f3f1b681c4965",
+    "media_id": "18069945404569155",
+    "permalink": "https://www.instagram.com/reel/DhgT5qysHDI/",
+    "published_date": "2026-12-29"
   },
   {
     "id": "auto-2026-12-22-regex-code-contract",
