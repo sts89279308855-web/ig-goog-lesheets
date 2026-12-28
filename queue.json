@@ -1712,5 +1712,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "6bd4e85cb6bf2e06e6c2c5bcd4e5d77dfb270647b63d3dcf56e61a8d60044140"
+  },
+  {
+    "id": "auto-2027-01-01-isblank-empty-string",
+    "date": "2027-01-01",
+    "status": "ready",
+    "format": "short",
+    "title": "Ячейка выглядит пустой. Но она не пустая",
+    "source_topic": "isblank-empty-string",
+    "topic_hash": "fbb404e132b5a32409fb3d86b1dab795c62d531c25bb5496c6fc56486076709c",
+    "video": "reels/auto-2027-01-01-isblank-empty-string.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2027-01-01-isblank-empty-string.mp4",
+    "caption": "Учебный пример. Google Таблицы, русская локаль, английские функции.\n\nПолностью очистите A2. В B2 =ISBLANK(A2) → TRUE.\nТеперь в A2 введите формулу =\"\". На экране пусто, но B2 = FALSE: формула существует и возвращает пустой текст.\nЕсли A2 содержит 0 или один пробел, B2 тоже FALSE. ISBLANK проверяет отсутствие содержимого, а не внешний вид ячейки. Это отличается от подсчёта пустых значений COUNTBLANK. Не удаляйте формулу только ради того, чтобы проверка показала TRUE.\n\nСохраните для проверки входных полей. Озвучка — синтетическая.",
+    "hashtags": "#googleтаблицы #формулы #ошибки #автоматизация",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 29.54,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "c0b7fd3d605a87fd82828b7b7d934feb419dfa8ab411a2dbc016d1cc31054fcd"
   }
 ]
