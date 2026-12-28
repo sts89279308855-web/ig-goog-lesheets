@@ -1737,5 +1737,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "c0b7fd3d605a87fd82828b7b7d934feb419dfa8ab411a2dbc016d1cc31054fcd"
+  },
+  {
+    "id": "auto-2027-01-02-int-negative-floor",
+    "date": "2027-01-02",
+    "status": "ready",
+    "format": "short",
+    "title": "Почему INT от минус 2,3 даёт минус 3?",
+    "source_topic": "int-negative-floor",
+    "topic_hash": "f7011776de8e2cf421c2409a6ac2ddf3184f54dc49fb7414812861a1a246f899",
+    "video": "reels/auto-2027-01-02-int-negative-floor.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2027-01-02-int-negative-floor.mp4",
+    "caption": "Учебный пример. Google Таблицы, русская локаль; английские функции. A2: число -2,3. В B2 =INT(A2) → -3: округление вниз, к меньшему целому. Если A2=2,3, результат 2; если A2=-2, результат -2. Это не удаление дробной части к нулю. Проверьте правило до применения к возвратам и отрицательным остаткам. Перешлите коллеге, который ожидает здесь -2. Озвучка — синтетическая.",
+    "hashtags": "#GoogleТаблицы #Формулы #Ошибки #Учет",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 25.71,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "818f49c3c8dc649379f7e94db0a707deaa9928f69413d241883b8934a05d6b6a"
   }
 ]
