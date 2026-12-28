@@ -285,3 +285,6 @@
 
 - 2026-12-28 — облачная публикация manual-2026-12-20-vika-moysklad-report: https://www.instagram.com/reel/Dhdu891TzLT/
   media_id=18197315305406494
+
+- 2026-12-29 — облачная публикация manual-2026-12-21-vika-revenue-expenses: https://www.instagram.com/reel/DhgT5qysHDI/
+  media_id=18069945404569155
