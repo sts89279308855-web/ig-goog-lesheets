@@ -1,11 +1,6 @@
 {
-  "status": "generated",
-  "generated": [
-    "auto-2027-01-01-isblank-empty-string",
-    "auto-2027-01-02-int-negative-floor"
-  ],
-  "stock_days": 8,
-  "remaining_topics": 14,
-  "updated_at": "2026-12-28T14:59:05.525553+05:00",
-  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/52270704468"
+  "status": "failed",
+  "message": "Video duration outside teaching format: 107.125",
+  "updated_at": "2026-12-29T14:44:15.225459+05:00",
+  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/52493742414"
 }
