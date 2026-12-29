@@ -1,7 +1,6 @@
 {
-  "status": "published",
-  "reel_id": "auto-2026-12-22-regex-code-contract",
-  "permalink": "https://www.instagram.com/reel/Dhi-BmnqUKI/",
-  "updated_at": "2026-12-30T01:47:27.102130+05:00",
-  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/52610329750"
+  "status": "skipped_already_posted_today",
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T02:54:42.819250+05:00",
+  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/52622001875"
 }
