@@ -288,3 +288,6 @@
 
 - 2026-12-29 — облачная публикация manual-2026-12-21-vika-revenue-expenses: https://www.instagram.com/reel/DhgT5qysHDI/
   media_id=18069945404569155
+
+- 2026-12-30 — облачная публикация auto-2026-12-22-regex-code-contract: https://www.instagram.com/reel/Dhi-BmnqUKI/
+  media_id=18120444548594933
