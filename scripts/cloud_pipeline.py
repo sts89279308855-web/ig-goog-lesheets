@@ -147,6 +147,7 @@ def generate():
   elif planned:candidates=[t for t in candidates if t.get('reel_id')==planned['id']]
   if not candidates:raise RuntimeError('Reviewed topic bank needs replenishment for '+day.isoformat()+'. Published videos are never recycled.')
   topic=candidates[0];rid=planned['id'] if planned else 'auto-'+day.isoformat()+'-'+topic['key']
+  print('Rendering',rid,'topic='+topic['key'],'format='+topic['format'],flush=True)
   work=ROOT/'build'/rid;video,checks=render(topic,work)
   if any(x['id']==rid and x.get('status')=='published' for x in queue()):raise RuntimeError('Video became published during rendering; do not replace it')
   upload_path='reels/'+rid+'.mp4';raw=video.read_bytes();sha256=hashlib.sha256(raw).hexdigest()
