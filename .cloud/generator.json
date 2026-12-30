@@ -1,10 +1,11 @@
 {
-  "status": "running",
+  "status": "generated",
   "generated": [
     "auto-2027-01-03-dget-single-record",
     "auto-2027-01-04-sign-balance-direction"
   ],
   "stock_days": 8,
-  "updated_at": "2026-12-30T14:36:16.701004+05:00",
+  "remaining_topics": 12,
+  "updated_at": "2026-12-30T14:36:18.038318+05:00",
   "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/52721538135"
 }
