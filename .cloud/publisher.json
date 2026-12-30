@@ -1,6 +1,6 @@
 {
-  "status": "skipped_already_posted_today",
-  "date": "2026-12-30",
-  "updated_at": "2026-12-30T03:42:39.959722+05:00",
-  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/52629816006"
+  "status": "failed",
+  "message": "MCP tool failed: INSTAGRAM_GET_USER_INFO",
+  "updated_at": "2026-12-30T21:59:10.966300+05:00",
+  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/52797287980"
 }
