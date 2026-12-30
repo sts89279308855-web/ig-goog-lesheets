@@ -1793,5 +1793,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "80ad8df1757f2182d8421b07f7bf773699c0032ff076cd9021b09c3583e16a9f"
+  },
+  {
+    "id": "auto-2027-01-04-sign-balance-direction",
+    "date": "2027-01-04",
+    "status": "ready",
+    "format": "short",
+    "title": "Одной формулой отличите минус, ноль и плюс",
+    "source_topic": "sign-balance-direction",
+    "topic_hash": "145a1f13ac71c28477d80fb605d455e8734991d1fc648e59a1870b2b7281d3ed",
+    "video": "reels/auto-2027-01-04-sign-balance-direction.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2027-01-04-sign-balance-direction.mp4",
+    "caption": "Учебный пример. Google Таблицы, русская локаль; английские функции. A2=-450; B2 =SIGN(A2) → -1. Измените A2 на 0: B2=0; на 120: B2=1. SIGN показывает знак числового значения, а не сумму или размер долга. Крайний случай: -0,01 тоже даёт -1. В примере входные значения — числа, не текстовые записи с валютой. Сохраните для классификации числовых отклонений. Озвучка — синтетическая.",
+    "hashtags": "#GoogleТаблицы #Формулы #Аналитика #Отчеты",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 31.12,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "a27e4baa8a49a28f6bad40dd4800a714d7b367c99a9c295db62e44f7762fa64f"
   }
 ]
