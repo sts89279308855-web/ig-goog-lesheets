@@ -1768,5 +1768,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "818f49c3c8dc649379f7e94db0a707deaa9928f69413d241883b8934a05d6b6a"
+  },
+  {
+    "id": "auto-2027-01-03-dget-single-record",
+    "date": "2027-01-03",
+    "status": "ready",
+    "format": "lesson",
+    "title": "Одна запись или ошибка: DGET замечает дубли",
+    "source_topic": "dget-single-record",
+    "topic_hash": "39d847c7254f45b20b063778428b71e245330fb790942670bb5a503b39573811",
+    "video": "reels/auto-2027-01-03-dget-single-record.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2027-01-03-dget-single-record.mp4",
+    "caption": "Учебный пример. Google Таблицы, русская локаль, английские функции, разделитель ;.\nA1:C1: ID, Название, Цена. A2:C4: P1 / Чай / 100; P2 / Кофе / 200; P3 / Вода / 50. Все ID — текст. E1: ID; E2: P2.\nВ G2:\n=DGET(A1:C4;\"Цена\";E1:E2)\nОтвет 200. Заголовок E1 должен совпадать с A1.\nИзмените E2 на P9: нет совпадений, #VALUE!. Верните P2 и замените A4 на P2: совпадений два, #NUM!, даже если цены равны. DGET требует ровно одну подходящую запись, а не выбирает первую.\nДля завершения проверки верните A4 = P3: снова 200. Не заменяйте ошибки нулевой ценой: выясните, отсутствует запись или задублирован ID. Совпадения проверяются по условиям; это не подтверждает корректность самого справочника. Для других типов критериев есть отдельные правила, здесь простой текстовый ID без шаблонных символов.\nСохраните для справочников с уникальными ID. Озвучка — синтетическая.",
+    "hashtags": "#googleтаблицы #формулы #урок #данные",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 75.67,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "80ad8df1757f2182d8421b07f7bf773699c0032ff076cd9021b09c3583e16a9f"
   }
 ]
