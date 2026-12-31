@@ -1,9 +1,6 @@
 {
-  "status": "running",
-  "generated": [
-    "auto-2027-01-05-address-coordinate-text"
-  ],
-  "stock_days": 8,
-  "updated_at": "2026-12-31T14:36:27.515435+05:00",
+  "status": "failed",
+  "message": "Speech synthesis failed at scene 1: service_error",
+  "updated_at": "2026-12-31T14:37:50.203545+05:00",
   "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/52940554527"
 }
