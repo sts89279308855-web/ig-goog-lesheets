@@ -1818,5 +1818,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "a27e4baa8a49a28f6bad40dd4800a714d7b367c99a9c295db62e44f7762fa64f"
+  },
+  {
+    "id": "auto-2027-01-05-address-coordinate-text",
+    "date": "2027-01-05",
+    "status": "ready",
+    "format": "short",
+    "title": "Строка 5, столбец 3 — какая это ячейка?",
+    "source_topic": "address-coordinate-text",
+    "topic_hash": "5758146b9bb4de215a42b8ab67c0d8492e3b21550a6cc3993ffa829f033da663",
+    "video": "reels/auto-2027-01-05-address-coordinate-text.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2027-01-05-address-coordinate-text.mp4",
+    "caption": "Учебный пример. Google Таблицы, русская локаль; английские функции, разделитель ;. A2: число 5 (номер строки); B2: число 3 (номер столбца). C2 =ADDRESS(A2;B2;4) → текст C5. Параметр 4 даёт адрес без знаков $. Измените B2 на 4: получите D5. Крайний случай: строка 0 недопустима — используйте целые положительные номера. ADDRESS возвращает текст адреса, а не содержимое C5 и не ссылку для перехода. Сохраните для расшифровки координат из отчётов. Озвучка — синтетическая.",
+    "hashtags": "#GoogleТаблицы #Формулы #Отчеты #Лайфхак",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 29.58,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "f9c160e1929c98240e0c7292451cbb6275e5ffc9431241b8c2e40fd260003bfd"
   }
 ]
