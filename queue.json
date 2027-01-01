@@ -1843,5 +1843,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "f9c160e1929c98240e0c7292451cbb6275e5ffc9431241b8c2e40fd260003bfd"
+  },
+  {
+    "id": "auto-2027-01-06-choose-priority-label",
+    "date": "2027-01-06",
+    "status": "ready",
+    "format": "lesson",
+    "title": "Код 1, 2 или 3 превращаем в понятный приоритет",
+    "source_topic": "choose-priority-label",
+    "topic_hash": "ea169eaba314529b76614681bf79f2d177898d3ffd182de4b6a61378b0e3d3be",
+    "video": "reels/auto-2027-01-06-choose-priority-label.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2027-01-06-choose-priority-label.mp4",
+    "caption": "Учебный пример. Google Таблицы, русская локаль; английские функции, разделитель ;. A1: Код; B1: Приоритет. A2: число 2. В B2 =CHOOSE(A2;\"Низкий\";\"Средний\";\"Высокий\") → Средний. Измените A2 на 1 → Низкий; на 3 → Высокий. Позиции начинаются с 1. Крайний случай: A2=4 — ошибка #NUM!, потому что варианта четыре нет. Верните A2=2: снова Средний. В этом примере разрешены только целые коды 1–3. CHOOSE не проверяет целочисленность: дробный индекс усекается, поэтому для ввода настройте отдельную проверку данных. Порядок значений является частью правила: не меняйте его без проверки кодов. Сохраните для небольшого фиксированного набора статусов. Для большого изменяемого справочника удобнее отдельная таблица соответствий. Озвучка — синтетическая.",
+    "hashtags": "#GoogleТаблицы #Формулы #Урок #Отчеты",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 82.12,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "7074cc10d73a920f30d8f17eff1a7a90b2eedcb16190a3dc1e3d826f8a4c3b32"
   }
 ]
