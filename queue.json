@@ -1868,5 +1868,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "7074cc10d73a920f30d8f17eff1a7a90b2eedcb16190a3dc1e3d826f8a4c3b32"
+  },
+  {
+    "id": "auto-2027-01-07-type-text-number",
+    "date": "2027-01-07",
+    "status": "ready",
+    "format": "short",
+    "title": "100 и «100» — разные данные",
+    "source_topic": "type-text-number",
+    "topic_hash": "b2638fe6c5e6594ba7ef4c7c22229b0ed898614d316b3a69f6cf3440225c470c",
+    "video": "reels/auto-2027-01-07-type-text-number.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2027-01-07-type-text-number.mp4",
+    "caption": "Учебный пример. Google Таблицы, русская локаль; английские функции. Введите в A2 число 100, в B2 =TYPE(A2) → 1 (число). Затем введите в A2 апостроф и 100: апостроф задаёт текст, B2 покажет 2. Внешне значения похожи. Крайний случай: формула =\"\" в A2 тоже возвращает текст, TYPE даст 2. Проверяйте тип до исправления импорта; TYPE только сообщает категорию и не преобразует данные. Сохраните для разбора странных значений в отчёте. Озвучка — синтетическая.",
+    "hashtags": "#GoogleТаблицы #Формулы #Ошибки #Данные",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 27.21,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "b1e9e37e11994497c5364f3bda993b28bf70f79655cac56c938f2c3d80dc5859"
   }
 ]
