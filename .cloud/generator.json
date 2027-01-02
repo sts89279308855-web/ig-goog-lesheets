@@ -1,11 +1,9 @@
 {
-  "status": "generated",
+  "status": "running",
   "generated": [
-    "auto-2027-01-06-choose-priority-label",
-    "auto-2027-01-07-type-text-number"
+    "auto-2027-01-08-proper-name-review"
   ],
   "stock_days": 8,
-  "remaining_topics": 9,
-  "updated_at": "2027-01-01T15:01:41.149490+05:00",
-  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/53122059192"
+  "updated_at": "2027-01-02T14:20:22.266784+05:00",
+  "run_url": "https://github.com/sts89279308855-web/ig-goog-lesheets/actions/runs/53277413641"
 }
