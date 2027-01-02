@@ -1918,5 +1918,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "09088fb70a65e19792c0cd655db93816ab31af5ac0d36e1f59fee1167f9a7ad8"
+  },
+  {
+    "id": "auto-2027-01-09-replace-fixed-code-segment",
+    "date": "2027-01-09",
+    "status": "ready",
+    "format": "short",
+    "title": "Замените часть кода по позиции",
+    "source_topic": "replace-fixed-code-segment",
+    "topic_hash": "3ed3ff3aa9ce980fff038340f6c624c2f8f3309e0cb494f595b7e85671ba2038",
+    "video": "reels/auto-2027-01-09-replace-fixed-code-segment.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2027-01-09-replace-fixed-code-segment.mp4",
+    "caption": "Учебный пример. Google Таблицы, русская локаль; английские функции, разделитель ;. A2: AB-123. В B2 =REPLACE(A2;4;3;\"777\") → AB-777. Начальная позиция 4, число заменяемых символов 3. Измените A2 на CD-456: результат CD-777. Крайний случай: в A2=ABCD-123 эта же формула даст ABC77723, потому что она работает по позиции, а не ищет дефис. Используйте только для заранее проверенного фиксированного формата. Сохраните для обработки кодов одинаковой структуры. Озвучка — синтетическая.",
+    "hashtags": "#GoogleТаблицы #Формулы #Коды #Данные",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 34.5,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "59de78ae01f893b01e263e8a618db7778321a0715aec691bd7c65a4a4f1c4a31"
   }
 ]
