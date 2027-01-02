@@ -1893,5 +1893,30 @@
       "synthetic_media_disclosed": true
     },
     "sha256": "b1e9e37e11994497c5364f3bda993b28bf70f79655cac56c938f2c3d80dc5859"
+  },
+  {
+    "id": "auto-2027-01-08-proper-name-review",
+    "date": "2027-01-08",
+    "status": "ready",
+    "format": "short",
+    "title": "Имена разным регистром? Начните с копии",
+    "source_topic": "proper-name-review",
+    "topic_hash": "075e653a4cc80a0497b1ad79486e4d07079b48f52cb24087190832df524c7ef4",
+    "video": "reels/auto-2027-01-08-proper-name-review.mp4",
+    "video_raw_url": "https://raw.githubusercontent.com/sts89279308855-web/ig-goog-lesheets/main/reels/auto-2027-01-08-proper-name-review.mp4",
+    "caption": "Учебный пример. Google Таблицы, русская локаль; английские функции. A2: иван петров. В B2 =PROPER(A2) → Иван Петров. Исходник A2 остаётся прежним. Крайний случай: ООО РОМАШКА превратится в Ооо Ромашка. PROPER меняет регистр по правилу, но не знает правильного написания имён и аббревиатур. Проверяйте результат и сохраняйте исходные данные. Перешлите тому, кто вручную исправляет регистр в списке. Озвучка — синтетическая.",
+    "hashtags": "#GoogleТаблицы #Формулы #Данные #Отчеты",
+    "thumb_offset": 3000,
+    "validation": {
+      "duration": 28.83,
+      "width": 720,
+      "height": 1280,
+      "audio": "aac",
+      "layout_checks": "passed",
+      "voice": "ru-RU-SvetlanaNeural",
+      "speech_tempo": 1.0,
+      "synthetic_media_disclosed": true
+    },
+    "sha256": "09088fb70a65e19792c0cd655db93816ab31af5ac0d36e1f59fee1167f9a7ad8"
   }
 ]
